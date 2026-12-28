@@ -52,6 +52,25 @@ figcaption{padding-top:14px;font-size:16px;line-height:1.45;max-width:46ch}
 figcaption b{display:block;font-weight:700;font-size:19px;line-height:1.25;margin-bottom:2px}
 figcaption span{display:block;margin-top:4px;color:var(--soft)}
 
+/* Depth: each piece is a mounted board that leans with the page as it scrolls.
+   --t is the scroll lean (-1 to 1), --px/--py follow the pointer, --ry/--rz are the resting angle */
+.piece{--t:0;--px:0;--py:0;--ry:0deg;--rz:0deg;position:relative;
+ transform:perspective(1100px) translateY(calc(max(var(--t),0)*46px)) rotateX(calc(var(--t)*20deg + var(--py)*-7deg)) rotateY(calc(var(--ry) + var(--px)*9deg)) rotateZ(var(--rz));
+ border-radius:8px;box-shadow:0 1px 0 #dcdcdc,0 2px 0 #cfcfcf,0 3px 0 #c2c2c2,0 4px 0 #b4b4b4,0 10px 14px -4px rgba(0,0,0,.28),0 30px 44px -14px rgba(0,0,0,.42)}
+.piece.ease{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.piece img{border-radius:8px}.line .piece img{box-shadow:none}
+.wall .piece{overflow:visible}.wall .piece:hover img{opacity:1}
+.wall .row{gap:clamp(16px,2.4vw,34px)}.hero .wall .row+.row{margin-top:clamp(24px,3vw,44px)}
+.wall .piece:first-child{--ry:9deg}.wall .piece:last-child{--ry:-9deg}
+.zoom+.zoom{margin-top:clamp(26px,2.6vw,38px)}
+.pair .zoom{--rz:-1.6deg}.pair .zoom+.zoom{--rz:1.4deg}
+.row:not(.five)>figure:first-child:not(:last-child)>.zoom{--ry:4deg}.row>figure:last-child:not(:first-child)>.zoom{--ry:-4deg}
+figure .piece{margin-bottom:12px}
+/* Videos and app screens sit in a phone */
+.phone{padding:clamp(6px,.6vw,9px);border-radius:clamp(20px,2vw,28px);background:#111;box-shadow:inset 0 0 0 1.5px #4a4a4a,inset 0 0 0 3px #000,0 1px 0 #3c3c3c,0 3px 0 #1a1a1a,0 12px 16px -4px rgba(0,0,0,.32),0 34px 46px -14px rgba(0,0,0,.5)}
+.phone video{border-radius:clamp(13px,1.4vw,19px)}
+.phone.wide{padding:clamp(6px,.6vw,9px) clamp(14px,1.6vw,24px)}.phone.wide img{border-radius:5px}
+
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 48px;margin-bottom:clamp(26px,3.4vw,48px)}
 .head p{font-size:18px;max-width:46ch}
 .logo{display:grid;place-items:center;flex:none}
@@ -103,10 +122,13 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
  .row{flex-wrap:wrap;row-gap:32px}.row>*,.five>*{flex:1 0 100%}
  .side{order:-1;padding:0}
  .apps li{font-size:14px}
+ .five .phone{width:min(76%,300px);margin-inline:auto}.five>*{text-align:left}
+ .wall .piece:first-child{--ry:6deg}.wall .row+.row .piece:first-child{--ry:-6deg}.wall .piece:nth-child(2){--ry:12deg}.wall .piece:last-child{--ry:-10deg}
+ .row:not(.five)>figure>.zoom.zoom{--ry:0deg}
  .wall .row{row-gap:var(--gap)}.wall a+a{flex:var(--r) 1 0}
  .about,.ways{grid-template-columns:minmax(0,1fr)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wall img{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wall img{transition:none}.piece.ease{transition:none}}
 </style></head><body id="top">
 <div class="sheet">
 <header class="bar"><a class="brand" href="#top" aria-label="DH, Danish Hilman, back to top">DH</a>
@@ -118,14 +140,14 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 <div class="go"><a href="#projects">See projects</a><a href="#video">Watch videos</a></div></div>
 <div class="wall">
 <div class="row">
-<a href="#seri-wajah" style="--r:1.25"><img src="media/facial-banner.jpg" alt="Seri Wajah facial treatment banner"></a>
-<a href="#video" style="--r:0.5625"><img src="media/rm128-last-call.jpg" alt="Makcik Urut RM128 video"></a>
-<a href="#tv-utech" style="--r:1"><img src="media/merdeka.jpg" alt="TV Utech Merdeka Day post"></a>
+<a class="piece" href="#seri-wajah" style="--r:1.25"><img src="media/facial-banner.jpg" alt="Seri Wajah facial treatment banner"></a>
+<a class="piece" href="#video" style="--r:0.5625"><img src="media/rm128-last-call.jpg" alt="Makcik Urut RM128 video"></a>
+<a class="piece" href="#tv-utech" style="--r:1"><img src="media/merdeka.jpg" alt="TV Utech Merdeka Day post"></a>
 </div>
 <div class="row">
-<a href="#makcik-urut" style="--r:2"><img src="media/voucher-front.jpg" alt="Makcik Urut RM99 voucher"></a>
-<a href="#video" style="--r:0.5625"><img src="media/luna-edge.jpg" alt="TV Utech Luna Edge video"></a>
-<a href="#makcik-urut" style="--r:1"><img src="media/rileks-raya.jpg" alt="Makcik Urut Rileks Raya post"></a>
+<a class="piece" href="#makcik-urut" style="--r:2"><img src="media/voucher-front.jpg" alt="Makcik Urut RM99 voucher"></a>
+<a class="piece" href="#video" style="--r:0.5625"><img src="media/luna-edge.jpg" alt="TV Utech Luna Edge video"></a>
+<a class="piece" href="#makcik-urut" style="--r:1"><img src="media/rileks-raya.jpg" alt="Makcik Urut Rileks Raya post"></a>
 </div>
 </div></section>
 
@@ -154,15 +176,15 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 <section id="video">
 <div class="head"><h2>Video</h2><p>Short vertical edits for product tours, installations, offers and events, most with titles and Malay captions.</p></div>
 <div class="row five">
-<figure style="--r:1"><video controls playsinline preload="none" poster="media/luna-edge.jpg" src="media/luna-edge.mp4" aria-label="Luna Edge TV cabinet video"></video>
+<figure style="--r:1"><div class="piece phone"><video controls playsinline preload="none" poster="media/luna-edge.jpg" src="media/luna-edge.mp4" aria-label="Luna Edge TV cabinet video"></video></div>
 <figcaption><div class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></div><b>Luna Edge</b>A captioned tour of the lighting, console and storage.<span>Vertical video, 24 s</span></figcaption></figure>
-<figure style="--r:1"><video controls playsinline preload="none" poster="media/pasang-apa-harini.jpg" src="media/pasang-apa-harini.mp4" aria-label="Pasang Apa Harini installation video"></video>
+<figure style="--r:1"><div class="piece phone"><video controls playsinline preload="none" poster="media/pasang-apa-harini.jpg" src="media/pasang-apa-harini.mp4" aria-label="Pasang Apa Harini installation video"></video></div>
 <figcaption><div class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></div><b>Pasang Apa Harini?</b>One wall in Kajang, from delivery truck to lit shelving.<span>Vertical video, 28 s</span></figcaption></figure>
-<figure style="--r:1"><video controls playsinline preload="none" poster="media/fluted-wall.jpg" src="media/fluted-wall.mp4" aria-label="Fluted Wall installation video"></video>
+<figure style="--r:1"><div class="piece phone"><video controls playsinline preload="none" poster="media/fluted-wall.jpg" src="media/fluted-wall.mp4" aria-label="Fluted Wall installation video"></video></div>
 <figcaption><div class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></div><b>Fluted Wall</b>The crew fits the panels, then shows the finished room.<span>Vertical video, 31 s</span></figcaption></figure>
-<figure style="--r:1"><video controls playsinline preload="none" poster="media/rm128-last-call.jpg" src="media/rm128-last-call.mp4" aria-label="RM128 last call video"></video>
+<figure style="--r:1"><div class="piece phone"><video controls playsinline preload="none" poster="media/rm128-last-call.jpg" src="media/rm128-last-call.mp4" aria-label="RM128 last call video"></video></div>
 <figcaption><div class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></div><b>RM128 last call</b>Presenter-led, with Malay captions and a product cut-out.<span>Vertical video, 16 s</span></figcaption></figure>
-<figure style="--r:1"><video controls playsinline preload="none" poster="media/booth-recap.jpg" src="media/booth-recap.mp4" aria-label="Makcik Urut booth recap video"></video>
+<figure style="--r:1"><div class="piece phone"><video controls playsinline preload="none" poster="media/booth-recap.jpg" src="media/booth-recap.mp4" aria-label="Makcik Urut booth recap video"></video></div>
 <figcaption><div class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></div><b>Booth recap</b>A Makcik Urut stall at an event: visitors, massages and herbal oil.<span>Vertical video, 60 s</span></figcaption></figure>
 </div>
 </section>
@@ -171,29 +193,29 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 <div class="head"><h2>Projects</h2><p>Print, social media and app design, from client work to my final year project.</p></div>
 <div class="head client" id="seri-wajah"><h3 class="logo sw"><img src="media/logo-seri-wajah.png" width="900" height="244" alt="Seri Wajah Muslimah Aesthetic"></h3><p>Print for a facial treatment brand for Muslim women. Purple ties the banner and the flyer together.</p></div>
 <div class="row">
-<figure style="--r:1.25"><button class="zoom"><img src="media/facial-banner.jpg" width="1680" height="1344" alt="Purple banner reading Rawatan Facial Muslimah, from RM69, with a woman in a lilac hijab"></button>
+<figure style="--r:1.25"><button class="zoom piece"><img src="media/facial-banner.jpg" width="1680" height="1344" alt="Purple banner reading Rawatan Facial Muslimah, from RM69, with a woman in a lilac hijab"></button>
 <figcaption><b>Facial treatment banner</b>One portrait, one service and one price, sized to be read from a distance.<span>Large-format print, 10 × 8 ft</span></figcaption></figure>
-<figure class="line" style="--r:0.688"><button class="zoom"><img src="media/flyer-outside.jpg" width="2000" height="1414" alt="Flyer outside: cover, fifteen branch addresses, Iris Laser and OxyCryo treatments"></button><button class="zoom"><img src="media/flyer-inside.jpg" width="2000" height="1414" alt="Flyer inside: brand strengths and four treatments, with a QR code"></button>
+<figure class="line pair" style="--r:0.688"><button class="zoom piece"><img src="media/flyer-outside.jpg" width="2000" height="1414" alt="Flyer outside: cover, fifteen branch addresses, Iris Laser and OxyCryo treatments"></button><button class="zoom piece"><img src="media/flyer-inside.jpg" width="2000" height="1414" alt="Flyer inside: brand strengths and four treatments, with a QR code"></button>
 <figcaption><b>Three-panel flyer</b>Six treatments, fifteen branches and a QR code for a mystery gift.<span>A4, two sides</span></figcaption></figure>
 </div>
 <div class="row">
-<figure style="--r:1.751"><button class="zoom"><img src="media/banner-artboard.jpg" width="1590" height="908" alt="Seri Wajah banner artboard in Adobe Illustrator, with a round photo of a facial behind the title"></button>
+<figure style="--r:1.751"><button class="zoom piece"><img src="media/banner-artboard.jpg" width="1590" height="908" alt="Seri Wajah banner artboard in Adobe Illustrator, with a round photo of a facial behind the title"></button>
 <figcaption><b>Banner in progress</b>Another version, with a round treatment photo behind the title.<span>Adobe Illustrator artboard</span></figcaption></figure>
-<figure style="--r:1.2"><button class="zoom"><img src="media/banner-on-site.jpg" width="786" height="655" alt="Street view of Masjid Al-Najihin with the purple Seri Wajah banner at the upper right of its banner frame"></button>
+<figure style="--r:1.2"><button class="zoom piece"><img src="media/banner-on-site.jpg" width="786" height="655" alt="Street view of Masjid Al-Najihin with the purple Seri Wajah banner at the upper right of its banner frame"></button>
 <figcaption><b>Banner on site</b>The purple Seri Wajah banner hanging outside Masjid Al-Najihin, upper right of the frame.<span>Installed print</span></figcaption></figure>
 </div>
 
 <div class="head client" id="makcik-urut"><h3 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></h3><p>Promotions for a traditional massage spa: a social post and a printed voucher.</p></div>
 <div class="row">
-<figure style="--r:1"><button class="zoom"><img src="media/rileks-raya.jpg" width="1350" height="1350" alt="Rileks Raya post: full body massage RM128 with a free bottle of herbal oil"></button>
+<figure style="--r:1"><button class="zoom piece"><img src="media/rileks-raya.jpg" width="1350" height="1350" alt="Rileks Raya post: full body massage RM128 with a free bottle of herbal oil"></button>
 <figcaption><b>Rileks Raya</b>A June 2025 offer: a full body massage at RM128 with free herbal oil.<span>Social post, 1350 × 1350</span></figcaption></figure>
-<figure style="--r:0.978"><button class="zoom"><img src="media/voucher-front.jpg" width="1600" height="800" alt="Voucher front with batik flowers: one 60-minute full body massage, RM99"></button><button class="zoom"><img src="media/voucher-back.jpg" width="1600" height="791" alt="Voucher back with terms and conditions"></button>
+<figure class="pair" style="--r:0.978"><button class="zoom piece"><img src="media/voucher-front.jpg" width="1600" height="800" alt="Voucher front with batik flowers: one 60-minute full body massage, RM99"></button><button class="zoom piece"><img src="media/voucher-back.jpg" width="1600" height="791" alt="Voucher back with terms and conditions"></button>
 <figcaption><b>RM99 massage voucher</b>Batik flowers on the front, with the terms on the same patterned red behind.<span>Print, 110 × 55 mm, two sides</span></figcaption></figure>
 </div>
 
 <div class="last" id="tv-utech">
 <div class="row">
-<figure style="--r:1"><button class="zoom"><img src="media/merdeka.jpg" width="1350" height="1350" alt="Merdeka Day Promotion post with three living rooms and the Malaysian flag"></button>
+<figure style="--r:1"><button class="zoom piece"><img src="media/merdeka.jpg" width="1350" height="1350" alt="Merdeka Day Promotion post with three living rooms and the Malaysian flag"></button>
 <figcaption><b>Merdeka Day promotion</b>The flag frames three finished living rooms, with the offer dates in one red button.<span>Social post, 1350 × 1350</span></figcaption></figure>
 <div class="side" style="--r:.978"><h3 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></h3><p>A holiday promotion for a custom TV cabinet maker. The three installation videos are in the <a href="#video">Video section</a>.</p></div>
 </div>
@@ -201,18 +223,22 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 
 <div class="last" id="fitscience">
 <div class="row">
-<figure style="--r:1.793"><button class="zoom"><img src="media/fitscience-menu.jpg" width="1456" height="812" alt="FitScience SPM main menu, titled Sistem Otot Rangka, with buttons for lessons, matching game, movement challenge and quiz"></button>
-<figcaption><b>Main menu</b>Lessons, a matching game, a movement challenge and a quiz.<span>App screen</span></figcaption></figure>
+<figure style="--r:0.705"><button class="zoom piece"><img src="media/fitscience-poster.jpg" width="1198" height="1700" alt="FitScience exhibition poster asking Which muscle is working?, with a squatting man stepping out of a phone that shows the app"></button>
+<figcaption><b>Exhibition poster</b>The app steps out of the phone, on the ARCLIGHT exhibition template.<span>A5 poster, 148 × 210 mm</span></figcaption></figure>
 <div class="side" style="--r:1.1"><img class="icon" src="media/fitscience-logo.png" width="480" height="480" alt="FitScience app logo"><h3 class="big">FitScience SPM</h3><p>My final year project for my bachelor’s degree: a learning app, in Malay, that teaches Form 4 and 5 Sports Science students how the muscles work.</p><p>Students explore each muscle group on a figure, then practise with two games.</p><p class="meta">Solo project, made with</p><ul class="apps used"><li><img src="media/app-unity.svg" alt="" class="ink">Unity</li>
 <li><img src="media/app-figma.svg" alt="" class="paper">Figma</li>
 <li><img src="media/app-illustrator.svg" alt="">Illustrator</li></ul></div>
 </div>
 <div class="row">
-<figure style="--r:1.793"><button class="zoom"><img src="media/fitscience-lesson.jpg" width="1456" height="812" alt="Lesson screen: a man in a squat with the quadriceps highlighted in red, beside its role and contraction type"></button>
+<figure style="--r:1.793"><button class="zoom piece phone wide"><img src="media/fitscience-menu.jpg" width="1456" height="812" alt="FitScience SPM main menu, titled Sistem Otot Rangka, with buttons for lessons, matching game, movement challenge and quiz"></button>
+<figcaption><b>Main menu</b>Lessons, a matching game, a movement challenge and a quiz.<span>App screen</span></figcaption></figure>
+<figure style="--r:1.793"><button class="zoom piece phone wide"><img src="media/fitscience-lesson.jpg" width="1456" height="812" alt="Lesson screen: a man in a squat with the quadriceps highlighted in red, beside its role and contraction type"></button>
 <figcaption><b>Lesson</b>Choose a muscle to see its role in a squat.<span>App screen</span></figcaption></figure>
-<figure style="--r:1.793"><button class="zoom"><img src="media/fitscience-matching.jpg" width="1456" height="812" alt="Matching game: five muscle group names on the left and five anatomy pictures on the right"></button>
+</div>
+<div class="row">
+<figure style="--r:1.793"><button class="zoom piece phone wide"><img src="media/fitscience-matching.jpg" width="1456" height="812" alt="Matching game: five muscle group names on the left and five anatomy pictures on the right"></button>
 <figcaption><b>Matching game</b>Drag each muscle name to the right picture.<span>App screen</span></figcaption></figure>
-<figure style="--r:1.793"><button class="zoom"><img src="media/fitscience-challenge.jpg" width="1456" height="812" alt="Movement challenge: a squatting man with four selectable points, a question and a 15-second timer"></button>
+<figure style="--r:1.793"><button class="zoom piece phone wide"><img src="media/fitscience-challenge.jpg" width="1456" height="812" alt="Movement challenge: a squatting man with four selectable points, a question and a 15-second timer"></button>
 <figcaption><b>Movement challenge</b>Find the main working muscle before time runs out.<span>App screen</span></figcaption></figure>
 </div>
 </div>
@@ -256,5 +282,28 @@ addEventListener('scroll',mark,{passive:true});mark();
 // Only one video plays at a time
 const vids=[...document.querySelectorAll('video')];
 vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>o!==v&&o.pause())));
+// Lean each piece with the scroll, and towards the pointer on a computer
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const pieces=[...document.querySelectorAll('.piece')].map(el=>({el,mid:0,t:null}));
+  const measure=()=>{for(const p of pieces){let y=p.el.offsetHeight/2,n=p.el;while(n){y+=n.offsetTop;n=n.offsetParent}p.mid=y}lean()};
+  let queued=false;
+  const lean=()=>{queued=false;
+    for(const p of pieces){
+      const x=(p.mid-scrollY-innerHeight/2)/innerHeight,a=Math.min(1,Math.max(0,Math.abs(x)-.14)/.5);
+      const t=p.el.classList.contains('playing')?0:(Math.sign(x)*a).toFixed(3);
+      if(t!==p.t){p.t=t;p.el.style.setProperty('--t',t)}
+    }};
+  const ask=()=>{if(!queued){queued=true;requestAnimationFrame(lean)}};
+  addEventListener('scroll',ask,{passive:true});
+  new ResizeObserver(measure).observe(document.body);addEventListener('resize',measure);measure();
+  vids.forEach(v=>['play','pause','ended'].forEach(e=>v.addEventListener(e,()=>{
+    const b=v.parentElement;b.classList.add('ease');b.classList.toggle('playing',!v.paused);ask();setTimeout(()=>b.classList.remove('ease'),400)})));
+  if(matchMedia('(hover:hover)').matches)pieces.forEach(({el})=>{
+    const set=(x,y)=>{el.style.setProperty('--px',x);el.style.setProperty('--py',y)};let box;
+    el.addEventListener('pointerenter',()=>{box=el.getBoundingClientRect();el.classList.add('ease')});
+    el.addEventListener('pointermove',e=>{if(box&&!el.classList.contains('playing'))set(((e.clientX-box.left)/box.width*2-1).toFixed(2),((e.clientY-box.top)/box.height*2-1).toFixed(2))});
+    el.addEventListener('pointerleave',()=>{set(0,0);setTimeout(()=>el.classList.remove('ease'),350)});
+  });
+}
 }
 </script></body></html>
