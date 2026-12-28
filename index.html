@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Danish Hilman Portfolio</title>
-<meta name="claude:search" content="A designer's portfolio website showing print, social media and vertical video work for three Malaysian brands. Visitors browse one panel per client, enlarge posters, flyers and vouchers, and play short promo videos. Dark navy rounded panels with glowing green curves, glass cards and pill buttons on a pale lime background. It ends with an about section, work experience, tools and contact details. Also known as a creative showcase or design CV.">
+<meta name="claude:search" content="A designer's portfolio website showing print, social media and vertical video work for three Malaysian brands. Visitors use a four-item menu (about, video, projects, contact), enlarge posters, flyers and vouchers, and play short promo videos. Dark navy rounded panels with glowing green curves, glass cards and pill buttons on a pale lime background. Includes work experience, software logos and contact details. Also known as a creative showcase or design CV.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Graphic design and short-form video by Hilman: banners, flyers, vouchers, social posts and vertical promos.">
 <meta property="og:title" content="Danish Hilman Portfolio">
@@ -13,7 +13,7 @@
 <style>
 :root{color-scheme:dark;--navy:#1b2130;--lime:#54f02a;--mint:#25f58a;--pale:#eef8dc;--ink:#10151f;--line:rgba(205,255,205,.2);--glass:rgba(120,190,140,.13);--gap:clamp(10px,1.3vw,18px);--go:linear-gradient(100deg,#6df03a,#25f58a)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;background:#dcf7cf}
+html{scroll-padding-top:84px;scroll-behavior:smooth;background:#dcf7cf}
 body{margin:0;color:var(--pale);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;padding:clamp(10px,2.6vw,44px);
  background:radial-gradient(70vw 60vw at 0 0,#cbf98c,transparent),radial-gradient(60vw 60vw at 100% 12%,#eef9e2,transparent),linear-gradient(#e6f9d4,#8ff48f)}
 h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:500;letter-spacing:-.025em;text-wrap:balance}
@@ -22,23 +22,25 @@ p{max-width:60ch}a{color:inherit}
 .panel{position:relative;max-width:1440px;margin:0 auto clamp(12px,2.6vw,40px);border-radius:clamp(20px,2.4vw,32px);background:var(--navy);padding:clamp(20px,5vw,72px);box-shadow:0 28px 50px -22px rgba(16,60,24,.55);isolation:isolate}
 .glow{position:absolute;inset:0;width:100%;height:100%;z-index:-1;border-radius:inherit;overflow:hidden}
 
-.hero{padding-top:18px;margin-bottom:clamp(40px,7vw,96px);padding-bottom:0}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 28px}
+.hero{margin-bottom:clamp(40px,7vw,96px);padding-bottom:0}
+.top{position:sticky;top:10px;z-index:5;max-width:1440px;margin:0 auto 12px;padding:6px clamp(20px,5vw,72px);border-radius:99px;background:var(--navy);box-shadow:0 12px 26px -12px rgba(16,60,24,.6);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 28px}
 .top a{display:inline-flex;align-items:center;gap:14px;min-height:48px;text-decoration:none}
 .top a:hover{text-decoration:underline;text-underline-offset:6px}
 .brand{font-weight:700;font-size:21px}
+nav a[aria-current]{color:#7dff57}
 nav{display:flex;flex-wrap:wrap;gap:0 clamp(18px,4vw,60px)}
 .dot{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--go);color:var(--ink)}
 svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-h1{display:flex;flex-wrap:wrap;align-items:center;gap:.12em .24em;font-size:clamp(46px,8vw,112px);line-height:1.12;margin-top:clamp(36px,7vw,104px)}
+h1{display:flex;flex-wrap:wrap;align-items:center;gap:.12em .24em;font-size:clamp(46px,8vw,112px);line-height:1.12;margin:0}
 h1 em{font-style:normal}
 h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
 h1 i{flex-basis:100%;height:0}
 .pill{display:inline-flex;align-items:center;gap:14px;padding:5px 26px 5px 5px;border:1px solid var(--line);border-radius:99px;background:var(--glass);font:400 clamp(15px,1.4vw,19px)/1.3 Figtree,sans-serif;letter-spacing:0}
 .lead{font-size:clamp(17px,1.6vw,21px);max-width:44ch;margin:24px 0 30px}
 .cta{display:inline-flex;align-items:center;gap:20px;padding:5px 5px 5px 28px;border-radius:99px;background:var(--go);color:var(--ink);font-weight:600;text-decoration:none}
-.cta .dot{background:var(--ink);color:#fff}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}.ghost{background:rgba(27,33,48,.85);color:var(--pale);box-shadow:inset 0 0 0 1px var(--line)}
+.cta .dot{background:var(--ink);color:#fff}.ghost .dot{background:var(--go);color:var(--ink)}
 .cta:hover,.card:hover .btn{filter:brightness(1.1)}
 
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);width:min(100%,900px);margin:clamp(28px,3vw,44px) 0 0 auto;transform:translateY(clamp(24px,4vw,56px))}
@@ -50,18 +52,22 @@ h1 i{flex-basis:100%;height:0}
 .card:last-child .btn{background:#17331c;color:#fff}
 
 .head{display:grid;grid-template-columns:1.2fr 1fr;gap:12px 48px;align-items:end;margin-bottom:clamp(24px,3vw,40px)}
-.head h2,.end h2{font-size:clamp(34px,4.8vw,62px);line-height:1.06}
+.head h2{font-size:clamp(34px,4.8vw,62px);line-height:1.06}
 .head p{font-size:18px}
 /* Client logos sit on their own brand colour */
 .logo{display:grid;place-items:center;border-radius:18px}
 .logo img{display:block;width:auto;height:auto;max-width:100%}
 .sw{background:#5a1a86}.mu{background:#74101f}.tv{background:#00238e}
-.head .logo{justify-self:start;width:min(100%,400px);height:150px;padding:20px}
-.head .logo img{width:310px}
+.head+.client{margin-top:clamp(36px,4vw,56px)}
+.v{grid-template-columns:repeat(4,minmax(0,1fr))}.two{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.one{align-items:center;gap:28px clamp(24px,5vw,72px)}.one p{margin-top:22px;font-size:18px}
+figcaption .logo{display:grid;height:58px;margin:0 0 14px;padding:8px;border-radius:12px}figcaption .logo img{max-height:40px;max-width:min(100%,160px)}
+.head .logo,.one .logo{justify-self:start;width:min(100%,400px);height:150px;padding:20px}
+.head .logo img,.one .logo img{width:310px}
 .card .logo{height:76px;margin:12px 0 10px;padding:8px 12px;border-radius:13px}
 .card .logo img{width:auto;height:auto;max-height:56px;max-width:min(100%,190px)}
 .grid{display:grid;gap:var(--gap)}
-.a{grid-template-columns:1.72fr 1fr}.d{grid-template-columns:1.72fr 1.2fr;margin-top:var(--gap)}.b{grid-template-columns:1fr 1fr .5925fr}.c{grid-template-columns:1fr .59fr .59fr .59fr}
+.a{grid-template-columns:1.72fr 1fr}.d{grid-template-columns:1.72fr 1.2fr;margin-top:var(--gap)}
 figure{margin:0;padding:12px;border:1px solid var(--line);border-radius:22px;background:rgba(58,84,78,.62)}
 .pair{display:grid;gap:12px;align-content:start}
 .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden}
@@ -71,15 +77,15 @@ figcaption{padding:14px 6px 6px;font-size:15.5px;line-height:1.45}.pair figcapti
 figcaption b{display:block;font-weight:600;font-size:20px;line-height:1.2;margin-bottom:4px}
 figcaption span{display:block;margin-top:6px;color:#8dfc6b}
 
-.end .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin-top:32px}
-.end .cols div{padding:24px;border:1px solid var(--line);border-radius:22px;background:rgba(40,72,56,.88)}
-.end h3{font-size:27px;margin-bottom:8px}
 .about{display:grid;grid-template-columns:1.3fr 1fr 1.1fr;gap:36px clamp(24px,3.4vw,52px)}
 .about img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .about h2,.contact h2{font-size:clamp(34px,4.8vw,62px);line-height:1.06}
 .about h2+p{margin:18px 0 28px}.about h3{font-size:24px;margin-bottom:14px}
-.about ol,.about ul{list-style:none;margin:0;padding:0}
-.tools{display:flex;flex-wrap:wrap;gap:10px}.tools li{padding:9px 20px;border:1px solid var(--line);border-radius:99px;background:rgba(58,84,78,.62)}
+.about ol{list-style:none;margin:0;padding:0}
+.soft{margin:40px 0 16px;font-size:24px}
+.apps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--gap)}
+.apps li{display:grid;justify-items:center;gap:12px;padding:20px 8px 16px;border:1px solid var(--line);border-radius:22px;background:rgba(58,84,78,.62);font-weight:500}
+.apps img{display:block;width:60px;height:60px;object-fit:contain}.apps .ink,.apps .paper{padding:11px;border-radius:13px;background:#000}.apps .paper{background:#fff}
 .jobs+h3{margin-top:32px}
 .jobs li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding:16px 0;border-top:1px solid var(--line)}
 .jobs b{font-weight:600;font-size:19px}.jobs span{color:#8dfc6b}.jobs p{flex-basis:100%;font-size:16px}
@@ -100,21 +106,21 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 @media(max-width:900px){
  .about{grid-template-columns:.8fr 1fr}.about>:last-child{grid-column:1/-1}
  .head,.a{grid-template-columns:minmax(0,1fr)}
- .a .pair,.b .pair{grid-template-columns:1fr 1fr}.pair figcaption{grid-column:1/-1}
- .b{grid-template-columns:1fr .5925fr}.b>:nth-child(2){grid-column:1/-1;grid-row:2}
- .c{grid-template-columns:repeat(3,minmax(0,1fr))}.c>:first-child{grid-column:1/-1}
+ .a .pair{grid-template-columns:1fr 1fr}.pair figcaption{grid-column:1/-1}
+ .v{grid-template-columns:repeat(2,minmax(0,1fr))}.apps{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:600px){
- .top nav{order:3;width:100%;justify-content:space-between;gap:0 10px;font-size:15px}
+ .top{padding:4px 18px}.top .brand{font-size:19px}.top nav{gap:0 14px;font-size:15px}
  h1 i{display:none}h1{gap:.1em .24em}h1 .pill{order:1;margin-top:10px}
  .about{grid-template-columns:minmax(0,1fr)}
- .cards,.b,.c,.d,.a .pair,.b .pair,.ways,.end .cols{grid-template-columns:minmax(0,1fr)}
- .b>*,.c>*{grid-column:auto!important;grid-row:auto!important}
+ .cards,.v,.two,.d,.a .pair,.ways{grid-template-columns:minmax(0,1fr)}
  .card{display:grid;grid-template-columns:104px 1fr;column-gap:12px}.card>img{grid-row:1/4;height:100%;aspect-ratio:auto}
  .card .logo{margin:0 0 8px;height:68px}.card>img{height:158px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body id="top">
+<header class="top"><a class="brand" href="#top">Hilman</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#video">Video</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
 <main>
 <section class="panel hero">
 <svg class="glow" viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -125,21 +131,58 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 <path d="M40 1060C260 640 620 470 850 560 1090 660 1080 900 980 1060Z" fill="#33741f" filter="url(#m)"/>
 <path d="M90 1040C260 780 520 610 690 625 800 640 730 740 600 800 460 865 370 940 300 1040Z" fill="url(#g)" filter="url(#s)"/>
 </svg>
-<header class="top"><a class="brand" href="#top">Hilman</a>
-<nav aria-label="Main"><a href="#seri-wajah">Seri Wajah</a><a href="#makcik-urut">Makcik Urut</a><a href="#tv-utech">TV Utech</a><a href="#about">About</a></nav>
-<a href="#contact">Contact <span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg></span></a></header>
 <h1><span style="--a:#8b9c9d;--b:#f3fbe4">Design that</span> <span style="--a:#86f04a;--b:#3dfb62">sells</span> <b class="pill"><em class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg></em>Print and social</b><i></i>
 <b class="pill"><em class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></em>Vertical video</b> <span style="--a:#86f04a;--b:#3dfb62">the</span> <span style="--a:#f3fbe4;--b:#8b9c9d">offer</span></h1>
 <p class="lead">I’m Hilman, a graphic designer and video editor. This is promotional work for three Malaysian brands, from a ten-foot banner to a sixteen-second reel.</p>
-<a class="cta" href="#seri-wajah">See the work <span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+<div class="ctas"><a class="cta" href="#projects">See the work <span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+<a class="cta ghost" href="#video">Watch videos <span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a></div>
 <div class="cards">
 <a class="card" href="#seri-wajah"><img src="media/facial-banner.jpg" alt="" style="object-position:50% 45%"><h2 class="logo sw"><img src="media/logo-seri-wajah.png" width="900" height="244" alt="Seri Wajah"></h2><p>Banner and flyer</p><span class="btn">View print</span></a>
-<a class="card" href="#makcik-urut"><img src="media/rileks-raya.jpg" alt="" style="object-position:50% 38%"><h2 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut"></h2><p>Post, voucher and reel</p><span class="btn">View campaign</span></a>
-<a class="card" href="#tv-utech"><img src="media/luna-edge.jpg" alt="" style="object-position:50% 16%"><h2 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></h2><p>Post and three videos</p><span class="btn">View videos</span></a>
+<a class="card" href="#makcik-urut"><img src="media/rileks-raya.jpg" alt="" style="object-position:50% 38%"><h2 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut"></h2><p>Post and voucher</p><span class="btn">View campaign</span></a>
+<a class="card" href="#video"><img src="media/luna-edge.jpg" alt="" style="object-position:50% 16%"><h2 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></h2><p>Post and three videos</p><span class="btn">Watch videos</span></a>
 </div></section>
 
-<section class="panel" id="seri-wajah"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f0" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M900-80Q1080 260 1560 380V-80Z" fill="#33741f" filter="url(#f0)"/></svg>
-<div class="head"><h2 class="logo sw"><img src="media/logo-seri-wajah.png" width="900" height="244" alt="Seri Wajah Muslimah Aesthetic"></h2><p>Print for a facial treatment brand for Muslim women. Purple ties the banner and the flyer together.</p></div>
+<section class="panel" id="about"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f5" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M1000-80Q1060 420 1560 560V-80Z" fill="#33741f" filter="url(#f5)"/></svg>
+<div class="about"><img src="media/hilman.jpg" width="960" height="1280" alt="Muhammad Danish Hilman in a striped shirt and backwards cap, sitting with arms crossed on a street lined with carved stone walls"><div>
+<h2>About me</h2>
+<p>I’m Muhammad Danish Hilman, a multimedia designer in Selangor, Malaysia. I design posters and social graphics, and I shoot and edit video. I’m studying for a bachelor’s degree in multimedia design, and I work in Malay and English.</p>
+</div><div>
+<h3>Experience</h3>
+<ol class="jobs">
+<li><b>Content creator</b><span>July 2025 – March 2026</span><p>Pharmascience Sales and Marketing. Shot, edited and optimised videos for Facebook and TikTok.</p>
+<li><b>Media intern</b><span>March – July 2025</span><p>Digital Eklan. Designed posters and social graphics, edited client videos with subtitles and music, and helped film interviews and b‑roll.</p>
+</ol>
+<h3>Education</h3>
+<ol class="jobs">
+<li><b>Bachelor in Multimedia Design</b><span>2026 – present</span><p>Universiti Kuala Lumpur, Malaysian Institute of Information Technology</p>
+<li><b>Diploma in Multimedia</b><span>2022 – 2025</span><p>Universiti Kuala Lumpur, Malaysian Institute of Information Technology</p>
+</ol></div></div>
+<h3 class="soft">Software</h3>
+<ul class="apps">
+<li><img src="media/app-photoshop.svg" alt="">Photoshop</li>
+<li><img src="media/app-illustrator.svg" alt="">Illustrator</li>
+<li><img src="media/app-animate.svg" alt="">Animate</li>
+<li><img src="media/app-capcut.svg" alt="" class="ink">CapCut</li>
+<li><img src="media/app-figma.svg" alt="" class="paper">Figma</li>
+<li><img src="media/app-canva.svg" alt="">Canva</li>
+</ul></section>
+
+<section class="panel" id="video"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M820 1000Q1000 560 1560 440V1000Z" fill="#33741f" filter="url(#f2)"/></svg>
+<div class="head"><h2>Video</h2><p>Short vertical edits with titles, Malay captions, product graphics and a closing call to action.</p></div>
+<div class="grid v">
+<figure><video controls playsinline preload="none" poster="media/luna-edge.jpg" src="media/luna-edge.mp4" aria-label="Luna Edge TV cabinet video"></video>
+<figcaption><span class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></span><b>Luna Edge</b>A captioned tour of the lighting, console and storage.<span>Vertical video, 24 s</span></figcaption></figure>
+<figure><video controls playsinline preload="none" poster="media/pasang-apa-harini.jpg" src="media/pasang-apa-harini.mp4" aria-label="Pasang Apa Harini installation video"></video>
+<figcaption><span class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></span><b>Pasang Apa Harini?</b>One wall in Kajang, from delivery truck to lit shelving.<span>Vertical video, 28 s</span></figcaption></figure>
+<figure><video controls playsinline preload="none" poster="media/fluted-wall.jpg" src="media/fluted-wall.mp4" aria-label="Fluted Wall installation video"></video>
+<figcaption><span class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></span><b>Fluted Wall</b>The crew fits the panels, then shows the finished room.<span>Vertical video, 31 s</span></figcaption></figure>
+<figure><video controls playsinline preload="none" poster="media/rm128-last-call.jpg" src="media/rm128-last-call.mp4" aria-label="RM128 last call video"></video>
+<figcaption><span class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut"></span><b>RM128 last call</b>Presenter-led, with Malay captions and a product cut-out.<span>Vertical video, 16 s</span></figcaption></figure>
+</div></section>
+
+<section class="panel" id="projects"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f0" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M900-80Q1080 260 1560 380V-80Z" fill="#33741f" filter="url(#f0)"/></svg>
+<div class="head"><h2>Projects</h2><p>Large banners, folded flyers, vouchers and social posts, laid out at final size and kept to each brand’s own colours.</p></div>
+<div class="head client" id="seri-wajah"><h3 class="logo sw"><img src="media/logo-seri-wajah.png" width="900" height="244" alt="Seri Wajah Muslimah Aesthetic"></h3><p>Print for a facial treatment brand for Muslim women. Purple ties the banner and the flyer together.</p></div>
 <div class="grid a">
 <figure><button class="zoom"><img src="media/facial-banner.jpg" width="1680" height="1344" alt="Purple banner reading Rawatan Facial Muslimah, from RM69, with a woman in a lilac hijab"></button>
 <figcaption><b>Facial treatment banner</b>One portrait, one service and one price, sized to be read from a distance.<span>Large-format print, 10 × 8 ft</span></figcaption></figure>
@@ -155,53 +198,21 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 </div></section>
 
 <section class="panel" id="makcik-urut"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f1" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M-120 420Q260 560 420 1000H-120Z" fill="#33741f" filter="url(#f1)"/></svg>
-<div class="head"><h2 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></h2><p>Promotions for a traditional massage spa, across a social post, a printed voucher and a reel.</p></div>
-<div class="grid b">
+<div class="head client"><h3 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></h3><p>Promotions for a traditional massage spa: a social post and a printed voucher.</p></div>
+<div class="grid two">
 <figure><button class="zoom"><img src="media/rileks-raya.jpg" width="1350" height="1350" alt="Rileks Raya post: full body massage RM128 with a free bottle of herbal oil"></button>
 <figcaption><b>Rileks Raya</b>A June 2025 offer: a full body massage at RM128 with free herbal oil.<span>Social post, 1350 × 1350</span></figcaption></figure>
 <figure class="pair"><button class="zoom"><img src="media/voucher-front.jpg" width="1600" height="800" alt="Voucher front with batik flowers: one 60-minute full body massage, RM99"></button>
 <button class="zoom"><img src="media/voucher-back.jpg" width="1600" height="791" alt="Voucher back with terms and conditions"></button>
 <figcaption><b>RM99 massage voucher</b>Batik flowers on the front, with the terms on the same patterned red behind.<span>Print, 110 × 55 mm, two sides</span></figcaption></figure>
-<figure id="reel"><video controls playsinline preload="none" poster="media/rm128-last-call.jpg" src="media/rm128-last-call.mp4" aria-label="RM128 last call video"></video>
-<figcaption><b>RM128 last call</b>Presenter-led, with Malay captions and a product cut-out.<span>Vertical video, 16 s</span></figcaption></figure>
 </div></section>
 
-<section class="panel" id="tv-utech"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M820 1000Q1000 560 1560 440V1000Z" fill="#33741f" filter="url(#f2)"/></svg>
-<div class="head"><h2 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></h2><p>Content for a custom TV cabinet maker: a holiday promotion and three videos of finished rooms and installations.</p></div>
-<div class="grid c">
+<section class="panel" id="tv-utech"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f8" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M-100-80H700Q420 420-100 560Z" fill="#33741f" filter="url(#f8)"/></svg>
+<div class="grid two one">
+<div><h3 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></h3><p>A holiday promotion for a custom TV cabinet maker. The three installation videos are in the <a href="#video">Video section</a>.</p></div>
 <figure><button class="zoom"><img src="media/merdeka.jpg" width="1350" height="1350" alt="Merdeka Day Promotion post with three living rooms and the Malaysian flag"></button>
 <figcaption><b>Merdeka Day promotion</b>The flag frames three finished living rooms, with the offer dates in one red button.<span>Social post, 1350 × 1350</span></figcaption></figure>
-<figure><video controls playsinline preload="none" poster="media/luna-edge.jpg" src="media/luna-edge.mp4" aria-label="Luna Edge TV cabinet video"></video>
-<figcaption><b>Luna Edge</b>A captioned tour of the lighting, console and storage.<span>Vertical video, 24 s</span></figcaption></figure>
-<figure><video controls playsinline preload="none" poster="media/pasang-apa-harini.jpg" src="media/pasang-apa-harini.mp4" aria-label="Pasang Apa Harini installation video"></video>
-<figcaption><b>Pasang Apa Harini?</b>One wall in Kajang, from delivery truck to lit shelving.<span>Vertical video, 28 s</span></figcaption></figure>
-<figure><video controls playsinline preload="none" poster="media/fluted-wall.jpg" src="media/fluted-wall.mp4" aria-label="Fluted Wall installation video"></video>
-<figcaption><b>Fluted Wall</b>The crew fits the panels, then shows the finished room.<span>Vertical video, 31 s</span></figcaption></figure>
 </div></section>
-
-<section class="panel end"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f9" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M-100-80H700Q420 420-100 560Z" fill="#33741f" filter="url(#f9)"/></svg><h2>What I make</h2><div class="cols">
-<div><h3>Print</h3><p>Large banners, folded flyers and two-sided vouchers, laid out at final size.</p></div>
-<div><h3>Social posts</h3><p>Seasonal and price-led promotions that keep to each brand’s own colours.</p></div>
-<div><h3>Vertical video</h3><p>Short edits with titles, Malay captions, product graphics and a closing call to action.</p></div>
-</div></section>
-
-<section class="panel" id="about"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f5" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M1000-80Q1060 420 1560 560V-80Z" fill="#33741f" filter="url(#f5)"/></svg>
-<div class="about"><img src="media/hilman.jpg" width="960" height="1280" alt="Muhammad Danish Hilman in a striped shirt and backwards cap, sitting with arms crossed on a street lined with carved stone walls"><div>
-<h2>About me</h2>
-<p>I’m Muhammad Danish Hilman, a multimedia designer in Selangor, Malaysia. I design posters and social graphics, and I shoot and edit video. I’m studying for a bachelor’s degree in multimedia design, and I work in Malay and English.</p>
-<h3>Tools</h3>
-<ul class="tools"><li>Photoshop<li>Illustrator<li>CapCut<li>Animate<li>Figma<li>Canva</ul>
-</div><div>
-<h3>Experience</h3>
-<ol class="jobs">
-<li><b>Content creator</b><span>July 2025 – March 2026</span><p>Pharmascience Sales and Marketing. Shot, edited and optimised videos for Facebook and TikTok.</p>
-<li><b>Media intern</b><span>March – July 2025</span><p>Digital Eklan. Designed posters and social graphics, edited client videos with subtitles and music, and helped film interviews and b-roll.</p>
-</ol>
-<h3>Education</h3>
-<ol class="jobs">
-<li><b>Bachelor in Multimedia Design</b><span>2026 – present</span><p>Universiti Kuala Lumpur, Malaysian Institute of Information Technology</p>
-<li><b>Diploma in Multimedia</b><span>2022 – 2025</span><p>Universiti Kuala Lumpur, Malaysian Institute of Information Technology</p>
-</ol></div></div></section>
 
 <section class="panel contact" id="contact">
 <h2>Let’s work together</h2>
@@ -228,6 +239,15 @@ document.querySelectorAll('[data-copy]').forEach(b=>{
     setTimeout(()=>b.textContent=label,2000);
   });
 });
+// Mark the menu item for the section on screen
+const links=[...document.querySelectorAll('nav a')],parts=['about','video','projects','makcik-urut','tv-utech','contact'].map(i=>document.getElementById(i));
+const mark=()=>{
+  let now='';for(const x of parts)if(x.getBoundingClientRect().top<innerHeight*.4)now=x.id;
+  if(now==='makcik-urut'||now==='tv-utech')now='projects';
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)now='contact';
+  links.forEach(l=>l.hash==='#'+now?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'));
+};
+addEventListener('scroll',mark,{passive:true});mark();
 // Only one video plays at a time
 const vids=[...document.querySelectorAll('video')];
 vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>o!==v&&o.pause())));
