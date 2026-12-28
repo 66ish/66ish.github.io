@@ -40,7 +40,7 @@ h1 i{flex-basis:100%;height:0}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);width:min(100%,900px);margin:clamp(28px,3vw,44px) 0 0 auto;transform:translateY(clamp(24px,4vw,56px))}
 .card{display:block;padding:12px;border:1px solid var(--line);border-radius:22px;background:rgba(52,84,70,.94);text-decoration:none;box-shadow:0 18px 30px -16px rgba(0,0,0,.6)}
 .card:last-child{background:linear-gradient(150deg,#2f7d1f,#5fa52b)}
-.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:13px}
+.card>img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:13px}
 .card h2{font-size:22px;margin:14px 6px 2px}.card p{margin:0 6px 14px;font-size:15px;line-height:1.4}
 .btn{display:grid;place-items:center;min-height:44px;border-radius:99px;background:var(--go);color:var(--ink);font-weight:600}
 .card:last-child .btn{background:#17331c;color:#fff}
@@ -48,6 +48,14 @@ h1 i{flex-basis:100%;height:0}
 .head{display:grid;grid-template-columns:1.2fr 1fr;gap:12px 48px;align-items:end;margin-bottom:clamp(24px,3vw,40px)}
 .head h2,.end h2{font-size:clamp(34px,4.8vw,62px);line-height:1.06}
 .head p{font-size:18px}
+/* Client logos sit on their own brand colour */
+.logo{display:grid;place-items:center;border-radius:18px}
+.logo img{display:block;width:auto;height:auto;max-width:100%}
+.sw{background:#5a1a86}.mu{background:#74101f}.tv{background:#00238e}
+.head .logo{justify-self:start;width:min(100%,400px);height:150px;padding:20px}
+.head .logo img{width:310px}
+.card .logo{height:76px;margin:12px 0 10px;padding:8px 12px;border-radius:13px}
+.card .logo img{width:auto;height:auto;max-height:56px;max-width:min(100%,190px)}
 .grid{display:grid;gap:var(--gap)}
 .a{grid-template-columns:1.72fr 1fr}.d{grid-template-columns:1.72fr 1.2fr;margin-top:var(--gap)}.b{grid-template-columns:1fr 1fr .5925fr}.c{grid-template-columns:1fr .59fr .59fr .59fr}
 figure{margin:0;padding:12px;border:1px solid var(--line);border-radius:22px;background:rgba(58,84,78,.62)}
@@ -98,8 +106,8 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
  .about{grid-template-columns:minmax(0,1fr)}
  .cards,.b,.c,.d,.a .pair,.b .pair,.ways,.end .cols{grid-template-columns:minmax(0,1fr)}
  .b>*,.c>*{grid-column:auto!important;grid-row:auto!important}
- .card{display:grid;grid-template-columns:104px 1fr;column-gap:12px}.card img{grid-row:1/4;height:118px;aspect-ratio:auto}
- .card h2{margin-top:2px}
+ .card{display:grid;grid-template-columns:104px 1fr;column-gap:12px}.card>img{grid-row:1/4;height:100%;aspect-ratio:auto}
+ .card .logo{margin:0 0 8px;height:68px}.card>img{height:158px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body id="top">
@@ -121,13 +129,13 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 <p class="lead">I’m Hilman, a graphic designer and video editor. This is promotional work for three Malaysian brands, from a ten-foot banner to a sixteen-second reel.</p>
 <a class="cta" href="#seri-wajah">See the work <span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
 <div class="cards">
-<a class="card" href="#seri-wajah"><img src="media/facial-banner.jpg" alt="" style="object-position:50% 45%"><h2>Seri Wajah</h2><p>Banner and flyer</p><span class="btn">View print</span></a>
-<a class="card" href="#makcik-urut"><img src="media/rileks-raya.jpg" alt="" style="object-position:50% 38%"><h2>Makcik Urut</h2><p>Post, voucher and reel</p><span class="btn">View campaign</span></a>
-<a class="card" href="#tv-utech"><img src="media/luna-edge.jpg" alt="" style="object-position:50% 16%"><h2>TV Utech</h2><p>Post and three videos</p><span class="btn">View videos</span></a>
+<a class="card" href="#seri-wajah"><img src="media/facial-banner.jpg" alt="" style="object-position:50% 45%"><h2 class="logo sw"><img src="media/logo-seri-wajah.png" width="900" height="244" alt="Seri Wajah"></h2><p>Banner and flyer</p><span class="btn">View print</span></a>
+<a class="card" href="#makcik-urut"><img src="media/rileks-raya.jpg" alt="" style="object-position:50% 38%"><h2 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut"></h2><p>Post, voucher and reel</p><span class="btn">View campaign</span></a>
+<a class="card" href="#tv-utech"><img src="media/luna-edge.jpg" alt="" style="object-position:50% 16%"><h2 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></h2><p>Post and three videos</p><span class="btn">View videos</span></a>
 </div></section>
 
 <section class="panel" id="seri-wajah"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f0" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M900-80Q1080 260 1560 380V-80Z" fill="#33741f" filter="url(#f0)"/></svg>
-<div class="head"><h2>Seri Wajah Muslimah Aesthetic</h2><p>Print for a facial treatment brand for Muslim women. Purple ties the banner and the flyer together.</p></div>
+<div class="head"><h2 class="logo sw"><img src="media/logo-seri-wajah.png" width="900" height="244" alt="Seri Wajah Muslimah Aesthetic"></h2><p>Print for a facial treatment brand for Muslim women. Purple ties the banner and the flyer together.</p></div>
 <div class="grid a">
 <figure><button class="zoom"><img src="media/facial-banner.jpg" width="1680" height="1344" alt="Purple banner reading Rawatan Facial Muslimah, from RM69, with a woman in a lilac hijab"></button>
 <figcaption><b>Facial treatment banner</b>One portrait, one service and one price, sized to be read from a distance.<span>Large-format print, 10 × 8 ft</span></figcaption></figure>
@@ -143,7 +151,7 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 </div></section>
 
 <section class="panel" id="makcik-urut"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f1" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M-120 420Q260 560 420 1000H-120Z" fill="#33741f" filter="url(#f1)"/></svg>
-<div class="head"><h2>Makcik Urut Muslimah Spa</h2><p>Promotions for a traditional massage spa, across a social post, a printed voucher and a reel.</p></div>
+<div class="head"><h2 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></h2><p>Promotions for a traditional massage spa, across a social post, a printed voucher and a reel.</p></div>
 <div class="grid b">
 <figure><button class="zoom"><img src="media/rileks-raya.jpg" width="1350" height="1350" alt="Rileks Raya post: full body massage RM128 with a free bottle of herbal oil"></button>
 <figcaption><b>Rileks Raya</b>A June 2025 offer: a full body massage at RM128 with free herbal oil.<span>Social post, 1350 × 1350</span></figcaption></figure>
@@ -155,7 +163,7 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 </div></section>
 
 <section class="panel" id="tv-utech"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M820 1000Q1000 560 1560 440V1000Z" fill="#33741f" filter="url(#f2)"/></svg>
-<div class="head"><h2>TV Utech Cabinet</h2><p>Content for a custom TV cabinet maker: a holiday promotion and three videos of finished rooms and installations.</p></div>
+<div class="head"><h2 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></h2><p>Content for a custom TV cabinet maker: a holiday promotion and three videos of finished rooms and installations.</p></div>
 <div class="grid c">
 <figure><button class="zoom"><img src="media/merdeka.jpg" width="1350" height="1350" alt="Merdeka Day Promotion post with three living rooms and the Malaysian flag"></button>
 <figcaption><b>Merdeka Day promotion</b>The flag frames three finished living rooms, with the offer dates in one red button.<span>Social post, 1350 × 1350</span></figcaption></figure>
