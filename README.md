@@ -1,4 +1,4 @@
-# Hilman design portfolio
+# Danish Hilman Portfolio
 
 Portfolio website of Muhammad Danish Hilman: print, social media and vertical video work.
 
