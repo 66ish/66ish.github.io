@@ -149,6 +149,7 @@ html{cursor:url(media/cursor-arrow.png) 2 1,auto;cursor:image-set(url(media/curs
 a,button,.go a,button.copy,dialog button,video{cursor:url(media/cursor-hand.png) 13 2,pointer;cursor:image-set(url(media/cursor-hand.png) 1x,url(media/cursor-hand-2x.png) 2x) 13 2,pointer}
 .zoom{cursor:url(media/cursor-zoom.png) 13 13,zoom-in;cursor:image-set(url(media/cursor-zoom.png) 1x,url(media/cursor-zoom-2x.png) 2x) 13 13,zoom-in}
 
+.making video{aspect-ratio:4/5}.making{margin-top:clamp(40px,5vw,72px)}.making .side{align-self:center}
 @media(max-width:900px){
  .cv{grid-template-columns:minmax(0,1fr)}.apps{grid-template-columns:repeat(4,minmax(0,1fr))}
  .five{flex-wrap:wrap;row-gap:32px}.five>*{flex:0 0 calc((100% - 2*var(--gap))/3)}
@@ -290,6 +291,10 @@ a,button,.go a,button.copy,dialog button,video{cursor:url(media/cursor-hand.png)
 <figcaption><b>Matching game</b>Drag each muscle name to the right picture.<span>App screen</span></figcaption></figure>
 <figure style="--r:1.793"><button class="zoom piece phone wide"><img src="media/fitscience-challenge.jpg" width="1456" height="812" alt="Movement challenge: a squatting man with four selectable points, a question and a 15-second timer"></button>
 <figcaption><b>Movement challenge</b>Find the main working muscle before time runs out.<span>App screen</span></figcaption></figure>
+</div>
+<div class="row making">
+<figure style="--r:.8"><div class="piece phone"><video controls playsinline preload="none" poster="media/fitscience-behind-the-scenes.jpg" src="media/fitscience-behind-the-scenes.mp4" width="1080" height="1350" aria-label="FitScience SPM behind the scenes video, no sound"></video></div></figure>
+<div class="side" style="--r:1.1"><h3 class="big">Behind the scenes</h3><p>A look inside FitScience in Unity: the menu and its buttons, the C# scripts that run the games, the layout of each screen, and the app being tested.</p><p class="meta">34 seconds, no sound</p></div>
 </div>
 </div>
 </div>
