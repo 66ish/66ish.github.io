@@ -144,6 +144,11 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 .b-fitscience .phone{box-shadow:inset 0 0 0 1.5px #6f8a92,inset 0 0 0 3px #000,0 3px 0 #33474e,0 24px 60px rgba(53,201,234,.22)}
 .contact{margin-top:0}
 
+/* Bigger black pointers, outlined in white so they show on dark areas */
+html{cursor:url(media/cursor-arrow.png) 2 1,auto;cursor:image-set(url(media/cursor-arrow.png) 1x,url(media/cursor-arrow-2x.png) 2x) 2 1,auto}
+a,button,.go a,button.copy,dialog button,video{cursor:url(media/cursor-hand.png) 13 2,pointer;cursor:image-set(url(media/cursor-hand.png) 1x,url(media/cursor-hand-2x.png) 2x) 13 2,pointer}
+.zoom{cursor:url(media/cursor-zoom.png) 13 13,zoom-in;cursor:image-set(url(media/cursor-zoom.png) 1x,url(media/cursor-zoom-2x.png) 2x) 13 13,zoom-in}
+
 @media(max-width:900px){
  .cv{grid-template-columns:minmax(0,1fr)}.apps{grid-template-columns:repeat(4,minmax(0,1fr))}
  .five{flex-wrap:wrap;row-gap:32px}.five>*{flex:0 0 calc((100% - 2*var(--gap))/3)}
