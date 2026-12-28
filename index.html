@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Danish Hilman Portfolio</title>
-<meta name="claude:search" content="A designer's portfolio website showing print, social media and vertical video work for three Malaysian brands. Visitors use a four-item menu (about, video, projects, contact), enlarge posters, flyers and vouchers, and play short promo videos. Dark navy rounded panels with glowing green curves, glass cards and pill buttons on a pale lime background. Includes work experience, software logos and contact details. Also known as a creative showcase or design CV.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Graphic design and short-form video by Hilman: banners, flyers, vouchers, social posts and vertical promos.">
 <meta property="og:title" content="Danish Hilman Portfolio">
@@ -9,154 +8,138 @@
 <meta property="og:url" content="https://66ish.github.io/">
 <meta property="og:description" content="Graphic design and short-form video by Hilman: banners, flyers, vouchers, social posts and vertical promos.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--navy:#1b2130;--lime:#54f02a;--mint:#25f58a;--pale:#eef8dc;--ink:#10151f;--line:rgba(205,255,205,.2);--glass:rgba(120,190,140,.13);--gap:clamp(10px,1.3vw,18px);--go:linear-gradient(100deg,#6df03a,#25f58a)}
+:root{color-scheme:light;--ink:#1c1c1c;--soft:#5c5c5c;--rule:#d9d9d9;--gap:clamp(10px,1.3vw,18px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:84px;scroll-behavior:smooth;background:#dcf7cf}
-body{margin:0;color:var(--pale);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;padding:clamp(10px,2.6vw,44px);
- background:radial-gradient(70vw 60vw at 0 0,#cbf98c,transparent),radial-gradient(60vw 60vw at 100% 12%,#eef9e2,transparent),linear-gradient(#e6f9d4,#8ff48f)}
-h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:500;letter-spacing:-.025em;text-wrap:balance}
-p{max-width:60ch}a{color:inherit}
-:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.panel{position:relative;max-width:1440px;margin:0 auto clamp(12px,2.6vw,40px);border-radius:clamp(20px,2.4vw,32px);background:var(--navy);padding:clamp(20px,5vw,72px);box-shadow:0 28px 50px -22px rgba(16,60,24,.55);isolation:isolate}
-.glow{position:absolute;inset:0;width:100%;height:100%;z-index:-1;border-radius:inherit;overflow:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+/* Charcoal surround, a little lighter towards the bottom, with the page as a white sheet */
+body{margin:0;background:linear-gradient(#222,#2f2f2f 50%,#434343);color:var(--ink);font:400 17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,84px)}h3{font-size:24px;letter-spacing:-.02em}
+p{max-width:58ch}a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.sheet{max-width:1400px;width:calc(100% - clamp(16px,9vw,200px));margin:clamp(8px,3.4vw,52px) auto;background:#fff;border-radius:clamp(16px,2.2vw,30px);overflow:clip;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+section,.bar,footer{padding-inline:clamp(14px,4.4vw,72px)}
+section{padding-block:clamp(56px,8vw,120px) 0}
 
-.hero{margin-bottom:clamp(40px,7vw,96px);padding-bottom:0}
-.top{position:sticky;top:10px;z-index:5;max-width:1440px;margin:0 auto 12px;padding:6px clamp(20px,5vw,72px);border-radius:99px;background:var(--navy);box-shadow:0 12px 26px -12px rgba(16,60,24,.6);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 28px}
-.top a{display:inline-flex;align-items:center;gap:14px;min-height:48px;text-decoration:none}
-.top a:hover{text-decoration:underline;text-underline-offset:6px}
-.brand{font-weight:700;font-size:21px}
-nav a[aria-current]{color:#7dff57}
-nav{display:flex;flex-wrap:wrap;gap:0 clamp(18px,4vw,60px)}
-.dot{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--go);color:var(--ink)}
-svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:0 24px;min-height:64px;background:#fff}
+.bar a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.brand{font-weight:800;font-size:28px;letter-spacing:-.04em;min-width:44px}
+nav{display:flex;gap:0 clamp(14px,3vw,40px)}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
 
-h1{display:flex;flex-wrap:wrap;align-items:center;gap:.12em .24em;font-size:clamp(46px,8vw,112px);line-height:1.12;margin:0}
-h1 em{font-style:normal}
-h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
-h1 i{flex-basis:100%;height:0}
-.pill{display:inline-flex;align-items:center;gap:14px;padding:5px 26px 5px 5px;border:1px solid var(--line);border-radius:99px;background:var(--glass);font:400 clamp(15px,1.4vw,19px)/1.3 Figtree,sans-serif;letter-spacing:0}
-.lead{font-size:clamp(17px,1.6vw,21px);max-width:44ch;margin:24px 0 30px}
-.cta{display:inline-flex;align-items:center;gap:20px;padding:5px 5px 5px 28px;border-radius:99px;background:var(--go);color:var(--ink);font-weight:600;text-decoration:none}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}.ghost{background:rgba(27,33,48,.85);color:var(--pale);box-shadow:inset 0 0 0 1px var(--line)}
-.cta .dot{background:var(--ink);color:#fff}.ghost .dot{background:var(--go);color:var(--ink)}
-.cta:hover,.card:hover .btn{filter:brightness(1.1)}
+.hero{padding-top:clamp(20px,3.4vw,52px)}
+h1{font-size:clamp(46px,9.4vw,136px);line-height:.94}
+.intro{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin:clamp(18px,2.4vw,34px) 0 clamp(26px,3.4vw,48px)}
+.intro p{font-size:clamp(17px,1.5vw,21px);max-width:46ch}
+.go{display:flex;gap:10px}
+.go a,button.copy,dialog button{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:2px solid var(--ink);background:var(--ink);color:#fff;font:500 16px "Schibsted Grotesk",sans-serif;text-decoration:none;cursor:pointer}
+.go a+a{background:#fff;color:var(--ink)}
 
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);width:min(100%,900px);margin:clamp(28px,3vw,44px) 0 0 auto;transform:translateY(clamp(24px,4vw,56px))}
-.card{display:block;padding:12px;border:1px solid var(--line);border-radius:22px;background:rgba(52,84,70,.94);text-decoration:none;box-shadow:0 18px 30px -16px rgba(0,0,0,.6)}
-.card:last-child{background:linear-gradient(150deg,#2f7d1f,#5fa52b)}
-.card>img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:13px}
-.card h2{font-size:22px;margin:14px 6px 2px}.card p{margin:0 6px 14px;font-size:15px;line-height:1.4}
-.btn{display:grid;place-items:center;min-height:44px;border-radius:99px;background:var(--go);color:var(--ink);font-weight:600}
-.card:last-child .btn{background:#17331c;color:#fff}
+/* Rows size each piece by its own shape (--r), so nothing is cropped */
+.row{display:flex;align-items:flex-start;gap:var(--gap)}
+.row>*{flex:var(--r) 1 0}
+.row+.row{margin-top:clamp(28px,3.4vw,48px)}.hero .row+.row{margin-top:var(--gap)}
+.row img,.row video{display:block;width:100%;height:auto}
+.wall a{overflow:hidden}.wall img{transition:opacity .2s}.wall a:hover img{opacity:.86}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.line img{box-shadow:0 0 0 1px var(--rule)}
+.zoom+.zoom{margin-top:16px}
+video{aspect-ratio:9/16;background:#000}
+figcaption{padding-top:14px;font-size:16px;line-height:1.45;max-width:46ch}
+figcaption b{display:block;font-weight:700;font-size:19px;line-height:1.25;margin-bottom:2px}
+figcaption span{display:block;margin-top:4px;color:var(--soft)}
 
-.head{display:grid;grid-template-columns:1.2fr 1fr;gap:12px 48px;align-items:end;margin-bottom:clamp(24px,3vw,40px)}
-.head h2{font-size:clamp(34px,4.8vw,62px);line-height:1.06}
-.head p{font-size:18px}
-/* Client logos sit on their own brand colour */
-.logo{display:grid;place-items:center;border-radius:18px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 48px;margin-bottom:clamp(26px,3.4vw,48px)}
+.head p{font-size:18px;max-width:46ch}
+.logo{display:grid;place-items:center;flex:none}
 .logo img{display:block;width:auto;height:auto;max-width:100%}
 .sw{background:#5a1a86}.mu{background:#74101f}.tv{background:#00238e}
-.head+.client{margin-top:clamp(36px,4vw,56px)}
-.v{grid-template-columns:repeat(4,minmax(0,1fr))}.two{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
-.one{align-items:center;gap:28px clamp(24px,5vw,72px)}.one p{margin-top:22px;font-size:18px}
-figcaption .logo{display:grid;height:58px;margin:0 0 14px;padding:8px;border-radius:12px}figcaption .logo img{max-height:40px;max-width:min(100%,160px)}
-.head .logo,.one .logo{justify-self:start;width:min(100%,400px);height:150px;padding:20px}
-.head .logo img,.one .logo img{width:310px}
-.card .logo{height:76px;margin:12px 0 10px;padding:8px 12px;border-radius:13px}
-.card .logo img{width:auto;height:auto;max-height:56px;max-width:min(100%,190px)}
-.grid{display:grid;gap:var(--gap)}
-.a{grid-template-columns:1.72fr 1fr}.d{grid-template-columns:1.72fr 1.2fr;margin-top:var(--gap)}
-figure{margin:0;padding:12px;border:1px solid var(--line);border-radius:22px;background:rgba(58,84,78,.62)}
-.pair{display:grid;gap:12px;align-content:start}
-.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden}
-.zoom img,video{display:block;width:100%;height:auto}
-video{aspect-ratio:9/16;background:#000;border-radius:12px}
-figcaption{padding:14px 6px 6px;font-size:15.5px;line-height:1.45}.pair figcaption{padding-top:2px}
-figcaption b{display:block;font-weight:600;font-size:20px;line-height:1.2;margin-bottom:4px}
-figcaption span{display:block;margin-top:6px;color:#8dfc6b}
+.client{margin-top:clamp(56px,7vw,104px);align-items:center;justify-content:flex-start}.head+.client{margin-top:0}
+.client .logo{width:min(100%,380px);height:140px;padding:20px}.client .logo img{width:300px}
+figcaption .logo{height:56px;padding:8px;margin-bottom:14px}figcaption .logo img{max-height:40px;max-width:min(100%,160px)}
+.last{margin-top:clamp(56px,7vw,104px)}.side{padding-left:clamp(0px,2vw,30px)}.side p{font-size:18px;margin-top:22px}.side .logo{width:min(100%,380px);height:140px;padding:20px}.side .logo img{width:300px}
 
-.about{display:grid;grid-template-columns:1.3fr 1fr 1.1fr;gap:36px clamp(24px,3.4vw,52px)}
-.about img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
-.about h2,.contact h2{font-size:clamp(34px,4.8vw,62px);line-height:1.06}
-.about h2+p{margin:18px 0 28px}.about h3{font-size:24px;margin-bottom:14px}
-.about ol{list-style:none;margin:0;padding:0}
-.soft{margin:40px 0 16px;font-size:24px}
-.apps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--gap)}
-.apps li{display:grid;justify-items:center;gap:12px;padding:20px 8px 16px;border:1px solid var(--line);border-radius:22px;background:rgba(58,84,78,.62);font-weight:500}
-.apps img{display:block;width:60px;height:60px;object-fit:contain}.apps .ink,.apps .paper{padding:11px;border-radius:13px;background:#000}.apps .paper{background:#fff}
-.jobs+h3{margin-top:32px}
-.jobs li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding:16px 0;border-top:1px solid var(--line)}
-.jobs b{font-weight:600;font-size:19px}.jobs span{color:#8dfc6b}.jobs p{flex-basis:100%;font-size:16px}
-.contact{margin-bottom:0;background:linear-gradient(115deg,#5cee35,#25f58a 60%,#b9f06a);color:var(--ink)}
-.ways{display:grid;grid-template-columns:1.25fr 1fr;gap:var(--gap);margin-top:32px}
-.ways div{padding:24px;border-radius:22px;background:var(--navy);color:var(--pale)}
-.ways span{display:flex;align-items:center;gap:12px;font-size:18px}.ways span svg{width:34px;height:34px;color:#5cee35}.wa{fill:#25d366}.ways a{display:block}.ways a{font-size:clamp(20px,2.5vw,31px);line-height:1.3;font-weight:500;margin:12px 0 20px;overflow-wrap:anywhere;text-underline-offset:6px;text-decoration-thickness:1px}
-.ways button{min-height:44px;padding:0 24px;border:0;border-radius:99px;background:var(--go);color:var(--ink);font:600 16px Figtree,sans-serif;cursor:pointer}
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;margin-top:36px}
+.side .icon{width:clamp(120px,11vw,152px);margin-bottom:20px}.big{font-size:clamp(32px,3.6vw,52px);letter-spacing:-.035em}.side .meta{color:var(--soft);font-size:16px}
+.about{display:grid;grid-template-columns:1.1fr 1.5fr;gap:clamp(28px,5vw,80px);align-items:start}
+.about>img{display:block;width:100%;height:auto}
+.about h2+p{font-size:clamp(19px,1.9vw,26px);line-height:1.42;margin:24px 0 44px}
+.cv{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(24px,3vw,48px)}
+ol,ul{list-style:none;margin:0;padding:0}
+.cv ol{margin-top:12px}.cv li{padding:16px 0;border-top:1px solid var(--rule)}
+.cv b,.cv span{display:block}.cv b{font-size:18px}.cv span{color:var(--soft)}.cv p{font-size:16px;margin-top:4px}
+.soft{margin:clamp(40px,5vw,72px) 0 20px}
+.apps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:24px var(--gap)}
+.apps li{display:grid;gap:10px;font-weight:500}
+.apps img{display:block;width:56px;height:56px;object-fit:contain}.apps .ink,.apps .paper{padding:10px;border-radius:12px;background:#000}.apps .paper{background:#fff;box-shadow:inset 0 0 0 1px var(--rule)}
+.apps.used{display:flex;flex-wrap:wrap;gap:14px clamp(12px,2vw,26px);margin-top:12px}.used li{font-size:15px}.used img{width:44px;height:44px}.apps.used .ink,.apps.used .paper{padding:8px;border-radius:10px}
+
+.contact{margin-top:clamp(64px,9vw,140px);padding-block:clamp(48px,7vw,104px);background:var(--ink);color:#fff}
+.contact :focus-visible,footer :focus-visible{outline-color:#fff}
+.ways{display:grid;grid-template-columns:1.3fr 1fr;gap:36px clamp(24px,5vw,80px);margin-top:clamp(32px,4vw,60px)}
+.ways span{display:flex;align-items:center;gap:12px;font-size:18px}
+.ways svg{width:32px;height:32px}.ways .i{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}.wa{fill:#25d366}
+.ways a{display:block;text-decoration:none}
+.ways b{display:inline-block;font-weight:700;font-size:clamp(21px,3vw,40px);line-height:1.25;letter-spacing:-.02em;margin:12px 0 22px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.ways a:hover b{text-decoration-thickness:4px}
+.ways .chat{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:#25d366;color:#0c1f13;font-weight:500;font-size:16px}
+button.copy{background:#fff;color:var(--ink);border-color:#fff}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding-block:14px;background:var(--ink);color:#fff;border-top:1px solid #454545}
 footer a{display:inline-flex;align-items:center;min-height:44px}
 
-dialog{width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:var(--ink);color:#fff}
+dialog{width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:#fff;color:var(--ink)}
 dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
-dialog div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 16px}
-dialog button{min-height:44px;padding:0 24px;border:0;border-radius:99px;background:var(--go);color:var(--ink);font:600 16px Figtree,sans-serif;cursor:pointer}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 16px;font-weight:700}
 dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 
 @media(max-width:900px){
- .about{grid-template-columns:.8fr 1fr}.about>:last-child{grid-column:1/-1}
- .head,.a{grid-template-columns:minmax(0,1fr)}
- .a .pair{grid-template-columns:1fr 1fr}.pair figcaption{grid-column:1/-1}
- .v{grid-template-columns:repeat(2,minmax(0,1fr))}.apps{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .cv{grid-template-columns:minmax(0,1fr)}.apps{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .five{flex-wrap:wrap;row-gap:32px}.five>*{flex:0 0 calc((100% - 2*var(--gap))/3)}
 }
 @media(max-width:600px){
- .top{padding:4px 18px}.top .brand{font-size:19px}.top nav{gap:0 14px;font-size:15px}
- h1 i{display:none}h1{gap:.1em .24em}h1 .pill{order:1;margin-top:10px}
- .about{grid-template-columns:minmax(0,1fr)}
- .cards,.v,.two,.d,.a .pair,.ways{grid-template-columns:minmax(0,1fr)}
- .card{display:grid;grid-template-columns:104px 1fr;column-gap:12px}.card>img{grid-row:1/4;height:100%;aspect-ratio:auto}
- .card .logo{margin:0 0 8px;height:68px}.card>img{height:158px}
+ .bar{min-height:56px}.brand{font-size:25px}nav{font-size:15px}
+ .row{flex-wrap:wrap;row-gap:32px}.row>*,.five>*{flex:1 0 100%}
+ .side{order:-1;padding:0}
+ .apps li{font-size:14px}
+ .wall .row{row-gap:var(--gap)}.wall a+a{flex:var(--r) 1 0}
+ .about,.ways{grid-template-columns:minmax(0,1fr)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wall img{transition:none}}
 </style></head><body id="top">
-<header class="top"><a class="brand" href="#top">Hilman</a>
+<div class="sheet">
+<header class="bar"><a class="brand" href="#top" aria-label="DH, Danish Hilman, back to top">DH</a>
 <nav aria-label="Main"><a href="#about">About</a><a href="#video">Video</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
 <main>
-<section class="panel hero">
-<svg class="glow" viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3dff14"/><stop offset=".6" stop-color="#6fdc2c"/><stop offset="1" stop-color="#b4ea62"/></linearGradient>
-<filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter><filter id="m" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="48"/></filter></defs>
-<path d="M480-40Q760 330 1480 520V-40Z" fill="#2a4a37" filter="url(#s)"/><path d="M1130-40Q1240 210 1480 330V-40Z" fill="#587a3f" opacity=".75" filter="url(#m)"/>
-<path d="M-60-40H70Q90 330-60 560Z" fill="#2f7a2a" filter="url(#m)"/>
-<path d="M40 1060C260 640 620 470 850 560 1090 660 1080 900 980 1060Z" fill="#33741f" filter="url(#m)"/>
-<path d="M90 1040C260 780 520 610 690 625 800 640 730 740 600 800 460 865 370 940 300 1040Z" fill="url(#g)" filter="url(#s)"/>
-</svg>
-<h1><span style="--a:#8b9c9d;--b:#f3fbe4">Design that</span> <span style="--a:#86f04a;--b:#3dfb62">sells</span> <b class="pill"><em class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg></em>Print and social</b><i></i>
-<b class="pill"><em class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></em>Vertical video</b> <span style="--a:#86f04a;--b:#3dfb62">the</span> <span style="--a:#f3fbe4;--b:#8b9c9d">offer</span></h1>
-<p class="lead">I’m Hilman, a graphic designer and video editor. This is promotional work for three Malaysian brands, from a ten-foot banner to a sixteen-second reel.</p>
-<div class="ctas"><a class="cta" href="#projects">See the work <span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-<a class="cta ghost" href="#video">Watch videos <span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a></div>
-<div class="cards">
-<a class="card" href="#seri-wajah"><img src="media/facial-banner.jpg" alt="" style="object-position:50% 45%"><h2 class="logo sw"><img src="media/logo-seri-wajah.png" width="900" height="244" alt="Seri Wajah"></h2><p>Banner and flyer</p><span class="btn">View print</span></a>
-<a class="card" href="#makcik-urut"><img src="media/rileks-raya.jpg" alt="" style="object-position:50% 38%"><h2 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut"></h2><p>Post and voucher</p><span class="btn">View campaign</span></a>
-<a class="card" href="#video"><img src="media/luna-edge.jpg" alt="" style="object-position:50% 16%"><h2 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></h2><p>Post and three videos</p><span class="btn">Watch videos</span></a>
+<section class="hero">
+<h1>Design that sells the offer</h1>
+<div class="intro"><p>I’m Hilman, a graphic designer and video editor. This is promotional work for three Malaysian brands, from a ten-foot banner to a sixteen-second reel.</p>
+<div class="go"><a href="#projects">See projects</a><a href="#video">Watch videos</a></div></div>
+<div class="wall">
+<div class="row">
+<a href="#seri-wajah" style="--r:1.25"><img src="media/facial-banner.jpg" alt="Seri Wajah facial treatment banner"></a>
+<a href="#video" style="--r:0.5625"><img src="media/rm128-last-call.jpg" alt="Makcik Urut RM128 video"></a>
+<a href="#tv-utech" style="--r:1"><img src="media/merdeka.jpg" alt="TV Utech Merdeka Day post"></a>
+</div>
+<div class="row">
+<a href="#makcik-urut" style="--r:2"><img src="media/voucher-front.jpg" alt="Makcik Urut RM99 voucher"></a>
+<a href="#video" style="--r:0.5625"><img src="media/luna-edge.jpg" alt="TV Utech Luna Edge video"></a>
+<a href="#makcik-urut" style="--r:1"><img src="media/rileks-raya.jpg" alt="Makcik Urut Rileks Raya post"></a>
+</div>
 </div></section>
 
-<section class="panel" id="about"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f5" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M1000-80Q1060 420 1560 560V-80Z" fill="#33741f" filter="url(#f5)"/></svg>
-<div class="about"><img src="media/hilman.jpg" width="960" height="1280" alt="Muhammad Danish Hilman in a striped shirt and backwards cap, sitting with arms crossed on a street lined with carved stone walls"><div>
-<h2>About me</h2>
+<section id="about"><div class="about">
+<img src="media/hilman.jpg" width="960" height="1280" alt="Muhammad Danish Hilman in a striped shirt and backwards cap, sitting with arms crossed on a street lined with carved stone walls">
+<div><h2>About me</h2>
 <p>I’m Muhammad Danish Hilman, a multimedia designer in Selangor, Malaysia. I design posters and social graphics, and I shoot and edit video. I’m studying for a bachelor’s degree in multimedia design, and I work in Malay and English.</p>
-</div><div>
-<h3>Experience</h3>
-<ol class="jobs">
+<div class="cv"><div><h3>Experience</h3><ol>
 <li><b>Content creator</b><span>July 2025 – March 2026</span><p>Pharmascience Sales and Marketing. Shot, edited and optimised videos for Facebook and TikTok.</p>
 <li><b>Media intern</b><span>March – July 2025</span><p>Digital Eklan. Designed posters and social graphics, edited client videos with subtitles and music, and helped film interviews and b‑roll.</p>
-</ol>
-<h3>Education</h3>
-<ol class="jobs">
+</ol></div><div><h3>Education</h3><ol>
 <li><b>Bachelor in Multimedia Design</b><span>2026 – present</span><p>Universiti Kuala Lumpur, Malaysian Institute of Information Technology</p>
 <li><b>Diploma in Multimedia</b><span>2022 – 2025</span><p>Universiti Kuala Lumpur, Malaysian Institute of Information Technology</p>
-</ol></div></div>
+</ol></div></div></div></div>
 <h3 class="soft">Software</h3>
 <ul class="apps">
 <li><img src="media/app-photoshop.svg" alt="">Photoshop</li>
@@ -165,63 +148,85 @@ dialog img{width:100%;height:100%;object-fit:contain;padding:0 16px 16px}
 <li><img src="media/app-capcut.svg" alt="" class="ink">CapCut</li>
 <li><img src="media/app-figma.svg" alt="" class="paper">Figma</li>
 <li><img src="media/app-canva.svg" alt="">Canva</li>
+<li><img src="media/app-unity.svg" alt="" class="ink">Unity</li>
 </ul></section>
 
-<section class="panel" id="video"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M820 1000Q1000 560 1560 440V1000Z" fill="#33741f" filter="url(#f2)"/></svg>
-<div class="head"><h2>Video</h2><p>Short vertical edits with titles, Malay captions, product graphics and a closing call to action.</p></div>
-<div class="grid v">
-<figure><video controls playsinline preload="none" poster="media/luna-edge.jpg" src="media/luna-edge.mp4" aria-label="Luna Edge TV cabinet video"></video>
-<figcaption><span class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></span><b>Luna Edge</b>A captioned tour of the lighting, console and storage.<span>Vertical video, 24 s</span></figcaption></figure>
-<figure><video controls playsinline preload="none" poster="media/pasang-apa-harini.jpg" src="media/pasang-apa-harini.mp4" aria-label="Pasang Apa Harini installation video"></video>
-<figcaption><span class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></span><b>Pasang Apa Harini?</b>One wall in Kajang, from delivery truck to lit shelving.<span>Vertical video, 28 s</span></figcaption></figure>
-<figure><video controls playsinline preload="none" poster="media/fluted-wall.jpg" src="media/fluted-wall.mp4" aria-label="Fluted Wall installation video"></video>
-<figcaption><span class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech"></span><b>Fluted Wall</b>The crew fits the panels, then shows the finished room.<span>Vertical video, 31 s</span></figcaption></figure>
-<figure><video controls playsinline preload="none" poster="media/rm128-last-call.jpg" src="media/rm128-last-call.mp4" aria-label="RM128 last call video"></video>
-<figcaption><span class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut"></span><b>RM128 last call</b>Presenter-led, with Malay captions and a product cut-out.<span>Vertical video, 16 s</span></figcaption></figure>
-</div></section>
+<section id="video">
+<div class="head"><h2>Video</h2><p>Short vertical edits for product tours, installations, offers and events, most with titles and Malay captions.</p></div>
+<div class="row five">
+<figure style="--r:1"><video controls playsinline preload="none" poster="media/luna-edge.jpg" src="media/luna-edge.mp4" aria-label="Luna Edge TV cabinet video"></video>
+<figcaption><div class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></div><b>Luna Edge</b>A captioned tour of the lighting, console and storage.<span>Vertical video, 24 s</span></figcaption></figure>
+<figure style="--r:1"><video controls playsinline preload="none" poster="media/pasang-apa-harini.jpg" src="media/pasang-apa-harini.mp4" aria-label="Pasang Apa Harini installation video"></video>
+<figcaption><div class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></div><b>Pasang Apa Harini?</b>One wall in Kajang, from delivery truck to lit shelving.<span>Vertical video, 28 s</span></figcaption></figure>
+<figure style="--r:1"><video controls playsinline preload="none" poster="media/fluted-wall.jpg" src="media/fluted-wall.mp4" aria-label="Fluted Wall installation video"></video>
+<figcaption><div class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></div><b>Fluted Wall</b>The crew fits the panels, then shows the finished room.<span>Vertical video, 31 s</span></figcaption></figure>
+<figure style="--r:1"><video controls playsinline preload="none" poster="media/rm128-last-call.jpg" src="media/rm128-last-call.mp4" aria-label="RM128 last call video"></video>
+<figcaption><div class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></div><b>RM128 last call</b>Presenter-led, with Malay captions and a product cut-out.<span>Vertical video, 16 s</span></figcaption></figure>
+<figure style="--r:1"><video controls playsinline preload="none" poster="media/booth-recap.jpg" src="media/booth-recap.mp4" aria-label="Makcik Urut booth recap video"></video>
+<figcaption><div class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></div><b>Booth recap</b>A Makcik Urut stall at an event: visitors, massages and herbal oil.<span>Vertical video, 60 s</span></figcaption></figure>
+</div>
+</section>
 
-<section class="panel" id="projects"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f0" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M900-80Q1080 260 1560 380V-80Z" fill="#33741f" filter="url(#f0)"/></svg>
-<div class="head"><h2>Projects</h2><p>Large banners, folded flyers, vouchers and social posts, laid out at final size and kept to each brand’s own colours.</p></div>
+<section id="projects">
+<div class="head"><h2>Projects</h2><p>Large banners, folded flyers, vouchers and social posts, laid out at final size and kept to each brand’s own colours. My final year app is here too.</p></div>
 <div class="head client" id="seri-wajah"><h3 class="logo sw"><img src="media/logo-seri-wajah.png" width="900" height="244" alt="Seri Wajah Muslimah Aesthetic"></h3><p>Print for a facial treatment brand for Muslim women. Purple ties the banner and the flyer together.</p></div>
-<div class="grid a">
-<figure><button class="zoom"><img src="media/facial-banner.jpg" width="1680" height="1344" alt="Purple banner reading Rawatan Facial Muslimah, from RM69, with a woman in a lilac hijab"></button>
+<div class="row">
+<figure style="--r:1.25"><button class="zoom"><img src="media/facial-banner.jpg" width="1680" height="1344" alt="Purple banner reading Rawatan Facial Muslimah, from RM69, with a woman in a lilac hijab"></button>
 <figcaption><b>Facial treatment banner</b>One portrait, one service and one price, sized to be read from a distance.<span>Large-format print, 10 × 8 ft</span></figcaption></figure>
-<figure class="pair"><button class="zoom"><img src="media/flyer-outside.jpg" width="2000" height="1414" alt="Flyer outside: cover, fifteen branch addresses, Iris Laser and OxyCryo treatments"></button>
-<button class="zoom"><img src="media/flyer-inside.jpg" width="2000" height="1414" alt="Flyer inside: brand strengths and four treatments, with a QR code"></button>
+<figure class="line" style="--r:0.688"><button class="zoom"><img src="media/flyer-outside.jpg" width="2000" height="1414" alt="Flyer outside: cover, fifteen branch addresses, Iris Laser and OxyCryo treatments"></button><button class="zoom"><img src="media/flyer-inside.jpg" width="2000" height="1414" alt="Flyer inside: brand strengths and four treatments, with a QR code"></button>
 <figcaption><b>Three-panel flyer</b>Six treatments, fifteen branches and a QR code for a mystery gift.<span>A4, two sides</span></figcaption></figure>
 </div>
-<div class="grid d">
-<figure><button class="zoom"><img src="media/banner-artboard.jpg" width="1590" height="908" alt="Seri Wajah banner artboard in Adobe Illustrator, with a round photo of a facial behind the title"></button>
+<div class="row">
+<figure style="--r:1.751"><button class="zoom"><img src="media/banner-artboard.jpg" width="1590" height="908" alt="Seri Wajah banner artboard in Adobe Illustrator, with a round photo of a facial behind the title"></button>
 <figcaption><b>Banner in progress</b>Another version, with a round treatment photo behind the title.<span>Adobe Illustrator artboard</span></figcaption></figure>
-<figure><button class="zoom"><img src="media/banner-on-site.jpg" width="786" height="655" alt="Street view of Masjid Al-Najihin with the purple Seri Wajah banner at the upper right of its banner frame"></button>
+<figure style="--r:1.2"><button class="zoom"><img src="media/banner-on-site.jpg" width="786" height="655" alt="Street view of Masjid Al-Najihin with the purple Seri Wajah banner at the upper right of its banner frame"></button>
 <figcaption><b>Banner on site</b>The purple Seri Wajah banner hanging outside Masjid Al-Najihin, upper right of the frame.<span>Installed print</span></figcaption></figure>
-</div></section>
+</div>
 
-<section class="panel" id="makcik-urut"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f1" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M-120 420Q260 560 420 1000H-120Z" fill="#33741f" filter="url(#f1)"/></svg>
-<div class="head client"><h3 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></h3><p>Promotions for a traditional massage spa: a social post and a printed voucher.</p></div>
-<div class="grid two">
-<figure><button class="zoom"><img src="media/rileks-raya.jpg" width="1350" height="1350" alt="Rileks Raya post: full body massage RM128 with a free bottle of herbal oil"></button>
+<div class="head client" id="makcik-urut"><h3 class="logo mu"><img src="media/logo-makcik-urut.png" width="900" height="287" alt="Makcik Urut Muslimah Spa"></h3><p>Promotions for a traditional massage spa: a social post and a printed voucher.</p></div>
+<div class="row">
+<figure style="--r:1"><button class="zoom"><img src="media/rileks-raya.jpg" width="1350" height="1350" alt="Rileks Raya post: full body massage RM128 with a free bottle of herbal oil"></button>
 <figcaption><b>Rileks Raya</b>A June 2025 offer: a full body massage at RM128 with free herbal oil.<span>Social post, 1350 × 1350</span></figcaption></figure>
-<figure class="pair"><button class="zoom"><img src="media/voucher-front.jpg" width="1600" height="800" alt="Voucher front with batik flowers: one 60-minute full body massage, RM99"></button>
-<button class="zoom"><img src="media/voucher-back.jpg" width="1600" height="791" alt="Voucher back with terms and conditions"></button>
+<figure style="--r:0.978"><button class="zoom"><img src="media/voucher-front.jpg" width="1600" height="800" alt="Voucher front with batik flowers: one 60-minute full body massage, RM99"></button><button class="zoom"><img src="media/voucher-back.jpg" width="1600" height="791" alt="Voucher back with terms and conditions"></button>
 <figcaption><b>RM99 massage voucher</b>Batik flowers on the front, with the terms on the same patterned red behind.<span>Print, 110 × 55 mm, two sides</span></figcaption></figure>
-</div></section>
+</div>
 
-<section class="panel" id="tv-utech"><svg class="glow" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="f8" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter></defs><path d="M-100-80H700Q420 420-100 560Z" fill="#33741f" filter="url(#f8)"/></svg>
-<div class="grid two one">
-<div><h3 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></h3><p>A holiday promotion for a custom TV cabinet maker. The three installation videos are in the <a href="#video">Video section</a>.</p></div>
-<figure><button class="zoom"><img src="media/merdeka.jpg" width="1350" height="1350" alt="Merdeka Day Promotion post with three living rooms and the Malaysian flag"></button>
+<div class="last" id="tv-utech">
+<div class="row">
+<figure style="--r:1"><button class="zoom"><img src="media/merdeka.jpg" width="1350" height="1350" alt="Merdeka Day Promotion post with three living rooms and the Malaysian flag"></button>
 <figcaption><b>Merdeka Day promotion</b>The flag frames three finished living rooms, with the offer dates in one red button.<span>Social post, 1350 × 1350</span></figcaption></figure>
-</div></section>
+<div class="side" style="--r:.978"><h3 class="logo tv"><img src="media/logo-tv-utech.png" width="798" height="186" alt="TV Utech Cabinet"></h3><p>A holiday promotion for a custom TV cabinet maker. The three installation videos are in the <a href="#video">Video section</a>.</p></div>
+</div>
+</div>
 
-<section class="panel contact" id="contact">
+<div class="last" id="fitscience">
+<div class="row">
+<figure style="--r:1.793"><button class="zoom"><img src="media/fitscience-menu.jpg" width="1456" height="812" alt="FitScience SPM main menu, titled Sistem Otot Rangka, with buttons for lessons, matching game, movement challenge and quiz"></button>
+<figcaption><b>Main menu</b>Lessons, a matching game, a movement challenge and a quiz.<span>App screen</span></figcaption></figure>
+<div class="side" style="--r:1.1"><img class="icon" src="media/fitscience-logo.png" width="480" height="480" alt="FitScience app logo"><h3 class="big">FitScience SPM</h3><p>My final year project for my bachelor’s degree: a learning app, in Malay, that teaches Form 4 and 5 Sports Science students how the muscles work.</p><p>Students explore each muscle group on a figure, then practise with two games.</p><p class="meta">Solo project, made with</p><ul class="apps used"><li><img src="media/app-unity.svg" alt="" class="ink">Unity</li>
+<li><img src="media/app-figma.svg" alt="" class="paper">Figma</li>
+<li><img src="media/app-illustrator.svg" alt="">Illustrator</li></ul></div>
+</div>
+<div class="row">
+<figure style="--r:1.793"><button class="zoom"><img src="media/fitscience-lesson.jpg" width="1456" height="812" alt="Lesson screen: a man in a squat with the quadriceps highlighted in red, beside its role and contraction type"></button>
+<figcaption><b>Lesson</b>Choose a muscle to see its role in a squat.<span>App screen</span></figcaption></figure>
+<figure style="--r:1.793"><button class="zoom"><img src="media/fitscience-matching.jpg" width="1456" height="812" alt="Matching game: five muscle group names on the left and five anatomy pictures on the right"></button>
+<figcaption><b>Matching game</b>Drag each muscle name to the right picture.<span>App screen</span></figcaption></figure>
+<figure style="--r:1.793"><button class="zoom"><img src="media/fitscience-challenge.jpg" width="1456" height="812" alt="Movement challenge: a squatting man with four selectable points, a question and a 15-second timer"></button>
+<figcaption><b>Movement challenge</b>Find the main working muscle before time runs out.<span>App screen</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
 <h2>Let’s work together</h2>
 <div class="ways">
-<div><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>Email</span><a href="mailto:danishhilman04@gmail.com">danishhilman04@gmail.com</a><button data-copy="danishhilman04@gmail.com">Copy email</button></div>
-<div><span><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</span><a href="https://wa.me/60192896218">+60 19-289 6218</a><button data-copy="+60192896218">Copy number</button></div>
-</div>
-<footer><span>Muhammad Danish Hilman, graphic design and video</span><a href="#top">Back to top</a></footer></section>
+<div><a href="mailto:danishhilman04@gmail.com"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>Email</span><b>danishhilman04@gmail.com</b></a><button class="copy" data-copy="danishhilman04@gmail.com">Copy email</button></div>
+<div><a href="https://wa.me/60192896218" target="_blank" rel="noopener"><span><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</span><b>+60 19-289 6218</b></a><a class="chat" href="https://wa.me/60192896218" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+</div></section>
 </main>
+<footer><span>Muhammad Danish Hilman, graphic design and video</span><a href="#top">Back to top</a></footer>
+</div>
 
 <dialog aria-label="Enlarged artwork"><div><span></span><button>Close</button></div><img alt=""></dialog>
 <script>
