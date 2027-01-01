@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hazlin Qistina portfolio</title>
+<meta name="description" content="Hazlin Qistina is a multimedia student making social media posts, posters, websites and 3D characters.">
+<meta property="og:title" content="Hazlin Qistina portfolio">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://66ish.github.io/hazlinqistina/">
+<meta property="og:description" content="Hazlin Qistina is a multimedia student making social media posts, posters, websites and 3D characters.">
+<meta property="og:image" content="https://66ish.github.io/hazlinqistina/img/preview.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;800&display=swap">
+<style>
+:root{--pink:#ffd3e0;--lilac:#dccdf7;--mint:#c9efdc;--sky:#cbe6fa;--butter:#fff0b8;--ink:#3a2b4d;--soft:#65577a;--berry:#a8386a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;color-scheme:light;background:#fffafc;color:var(--ink);font:17px/1.55 Gabarito,"Trebuchet MS",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid #0b57d0;outline-offset:3px}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2{font-weight:800;line-height:1;letter-spacing:-.02em}
+h2{font-size:clamp(36px,5vw,52px);margin-bottom:clamp(24px,3vw,40px)}
+h3{font-size:24px;font-weight:600;line-height:1.2}
+.band{padding:clamp(56px,8vw,104px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+
+header{position:sticky;top:0;z-index:5;background:var(--pink);padding:0 max(5vw,16px)}
+header .in{display:flex;justify-content:space-between;align-items:center;min-height:60px}
+.logo{font-weight:800;font-size:22px;line-height:44px;text-decoration:none}
+nav{display:flex;gap:clamp(12px,3vw,34px)}
+nav a{line-height:44px;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+
+.hero{background:var(--pink);padding:clamp(20px,3vw,40px) max(5vw,16px) clamp(56px,7vw,90px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(20px,4vw,60px);align-items:center}
+h1{font-size:clamp(54px,8.2vw,108px);line-height:.9}
+.hero p{font-size:clamp(19px,2vw,24px);line-height:1.35;margin:22px 0 28px;max-width:20em}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;line-height:52px;padding:0 28px}
+.btn:hover{background:var(--berry)}
+.pile{position:relative;aspect-ratio:1/.84}
+.pile button{position:absolute;transform:rotate(var(--r));transition:transform .25s}
+.pile button:hover{transform:rotate(0) scale(1.03);z-index:3}
+.pile img{width:100%;box-shadow:0 2px 3px #8a4a7033,0 18px 34px #8a4a704d}
+
+.about{background:var(--lilac)}
+.about .in{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(28px,6vw,90px);align-items:end}
+.about .big{font-size:clamp(25px,3.3vw,40px);line-height:1.2;font-weight:500}
+dl div{padding:12px 0;border-top:1px solid #8a76ad}
+dt{font-size:15px}dd{font-weight:600;font-size:19px;overflow-wrap:anywhere}
+
+.job{display:grid;grid-template-columns:150px 1fr 1.5fr;gap:12px clamp(20px,4vw,56px);align-items:center;padding:24px 0;border-top:2px solid var(--ink)}
+.job img{width:150px;height:110px;object-fit:cover}
+.job p{color:var(--soft);max-width:36em}.job h3+p{color:var(--berry);font-weight:500}
+
+.art{background:var(--butter)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.cap{display:block;line-height:1.3}.cap b{display:block;font-weight:600;font-size:18px}.cap small{font-size:15px;color:var(--soft)}
+.hint{color:var(--soft);margin:-18px 0 32px}
+.art h3{margin:clamp(44px,5vw,68px) 0 22px}.art .hint+h3{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 20px}
+.web{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mix{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.art button{display:flex;flex-direction:column;justify-content:flex-start}
+.art button img{width:100%;margin-bottom:12px;transition:transform .25s}
+.art button:hover img{transform:translateY(-6px)}
+.grid img{aspect-ratio:4/5;object-fit:cover}
+.mix button{padding:clamp(16px,3.5vw,44px);background:var(--mint);align-items:center;justify-content:center;text-align:center}
+.mix button+button{background:var(--sky)}
+.mix .cap small{color:inherit}
+.mix img{width:min(100%,311px)!important}
+
+.con{background:var(--mint)}
+.con .in{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,6vw,90px)}
+.ways a{display:block;padding:16px 0;border-bottom:1px solid #6d9a85;text-decoration:none;font-size:clamp(21px,2.4vw,28px);font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.ways small{display:block;font-size:15px;font-weight:400;color:#4b5f63}
+.ways a:hover{color:var(--berry)}
+form{background:#fff;color:var(--ink);padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:1fr 1fr;gap:22px 24px;align-content:start}
+label{font-size:15px;font-weight:500}
+input,textarea{display:block;width:100%;min-height:44px;font:inherit;font-weight:400;font-size:17px;color:var(--ink);background:none;border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:8px 0}
+textarea{resize:vertical;min-height:110px}
+.w{grid-column:1/-1}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.go a{flex:1 1 180px;text-align:center;line-height:50px;text-decoration:none;font-weight:600;border:2px solid var(--ink)}
+.go a:first-child{background:var(--pink)}.go a:hover{background:var(--ink);color:#fff}
+.note{font-size:15px;color:var(--soft)}
+footer{background:var(--pink);text-align:center;padding:20px 16px;font-weight:500}
+
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:16px;border:0;background:#3a2b4df7;color:#fff}
+dialog[open]{display:grid;grid-template:1fr auto/1fr;gap:14px;justify-items:center;align-items:center}
+dialog img{max-height:calc(100dvh - 170px);max-width:100%;min-height:0}
+dialog .cap small{color:#e6dcf2}
+.bar{display:flex;gap:12px;align-items:center;width:min(100%,620px);justify-content:space-between}
+.bar .cap{flex:1;text-align:center}
+.bar button{min-width:48px;height:48px;border:1px solid #b9a9d0;text-align:center;padding:0 12px}
+#x{position:absolute;top:14px;right:14px;height:44px;padding:0 16px;background:var(--pink);color:var(--ink);font-weight:600}
+.bar button:hover{background:var(--berry)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.about .in,.con .in{grid-template-columns:1fr}
+.job{grid-template-columns:96px 1fr;align-items:start}.job img{width:96px;height:96px}.job>p{grid-column:1/-1}}
+@media(max-width:600px){.hero .in,.web,.mix{grid-template-columns:1fr}h1{font-size:clamp(54px,18vw,84px)}.grid{grid-template-columns:1fr 1fr;gap:24px 14px}
+nav a{font-size:15px}.logo{font-size:18px}form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<header><div class="in"><a class="logo" href="#home">Hazlin</a>
+<nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#artwork">Artwork</a><a href="#contact">Contact</a></nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="in"><div><h1>Hazlin Qistina</h1><p>Multimedia student making posts, posters, websites and 3D characters.</p><a class="btn" href="#artwork">See my artwork</a></div>
+<div class="pile" id="pile"></div></div></section>
+
+<section class="band about" id="about"><div class="in"><div>
+<h2>About</h2>
+<p class="big">Hi, I’m Hazlin. I’m a multimedia student. My work runs from resume tips for fresh graduates to a furry green monster.</p></div>
+<dl><div><dt>Full name</dt><dd>Hazlin Qistina binti Bazlulakmal</dd></div><div><dt>Studying</dt><dd>Multimedia</dd></div><div><dt>Work</dt><dd>Social media, posters, web, 3D</dd></div></dl>
+</div></section>
+
+<section class="band exp" id="experience"><div class="in"><h2>Experience</h2>
+<div class="job"><img src="img/linkedin.jpg" alt=""><div><h3>Social media design</h3><p>CareerCube</p></div><p>Twelve post covers in Bahasa Melayu for a graduate career centre, on resumes, interviews, job scams, salaries and AI.</p></div>
+<div class="job"><img src="img/tour.jpg" alt="" style="object-position:50% 12%"><div><h3>Poster design</h3><p>wave to earth</p></div><p>A North America tour poster with cut-out figures on crumpled paper and seven show dates set in three columns.</p></div>
+<div class="job"><img src="img/web-welcome.jpg" alt=""><div><h3>Web design</h3><p>Samantha portfolio</p></div><p>Welcome and contact pages for a portfolio website, with a chrome heart, layered lettering and a message form.</p></div>
+<div class="job"><img src="img/monster.jpg" alt=""><div><h3>3D character</h3><p>Green monster</p></div><p>A furry, horned character with glossy eyes, rendered in a desert scene.</p></div>
+</div></section>
+
+<section class="band art" id="artwork"><div class="in"><h2>Artwork</h2>
+<p class="hint">Select any piece to see it larger.</p>
+<h3>CareerCube social media posts</h3><div class="grid" id="grid"></div>
+<h3>Website design</h3><div class="web" id="web"></div>
+<h3>Poster and 3D character</h3><div class="mix" id="mix"></div>
+</div></section>
+
+<section class="band con" id="contact"><div class="in">
+<div class="ways"><h2>Contact</h2>
+<a href="mailto:aqistina003@gmail.com"><small>Email</small>aqistina003@gmail.com</a>
+<a href="tel:+60197777297"><small>Phone</small>019-777 7297</a>
+<a href="https://wa.me/60197777297"><small>WhatsApp</small>Chat with me</a></div>
+<form id="f"><label>Your name<input id="name" autocomplete="name"></label><label>Subject<input id="subject"></label>
+<label class="w">Leave me a message<textarea id="message"></textarea></label>
+<div class="w go"><a id="wa" href="https://wa.me/60197777297">Send by WhatsApp</a><a id="em" href="mailto:aqistina003@gmail.com">Send by email</a></div>
+<p class="w note">Your message opens in WhatsApp or your email app, ready for you to send.</p></form>
+</div></section>
+</main>
+<footer>© 2027 Hazlin Qistina</footer>
+
+<dialog id="dlg" aria-label="Artwork viewer"><button id="x">Close</button><img id="big" alt=""><div class="bar"><button id="prev" aria-label="Previous">←</button><span class="cap"><b id="bt"></b><small id="bs"></small></span><button id="next" aria-label="Next">→</button></div></dialog>
+
+<script>{
+const $=i=>document.getElementById(i);
+const W=[['prompt','5 AI Prompt','Prompts for a 10-minute resume'],['resume','Graduan Perlu Elak','Resume mistakes to avoid'],['scam','Cara Kenal Pasti Iklan Kerja Palsu','How to spot fake job ads'],['ai-jobs','Adakah AI akan ambil alih kerja anda?','Will AI take your job?'],
+['kit','Kit Dapat Kerja','Interview flash card kit'],['hidden','Apa Itu Hidden Job Market','What the hidden job market is'],['checklist','Resume Checklist','For 2025 fresh graduates'],['linkedin','Majikan Jumpa Anda','Get found on LinkedIn'],
+['pomodoro','Anda Mahu Jadi Lebih Produktif?','The Pomodoro technique'],['salary','5 Sumber Rujukan Tangga Gaji','Five salary guides'],['tools','Alat AI','AI tools for job seekers'],['hire','Why Should We Hire You?','The best way to answer'],
+['web-welcome','Welcome page','Samantha portfolio website'],['web-contact','Contact page','Samantha portfolio website'],
+['tour','wave to earth tour poster','Poster design'],['monster','Green monster','3D character']];
+const card=([f,t,s],i)=>`<button data-i="${i}"><img src="img/${f}.jpg" alt="${t}"><span class="cap"><b>${t}</b><small>${s}</small></span></button>`;
+const all=W.map(card);$('grid').innerHTML=all.slice(0,12).join('');$('web').innerHTML=all.slice(12,14).join('');$('mix').innerHTML=all.slice(14).join('');
+// hero pile: piece, left %, top %, width %, tilt
+$('pile').innerHTML=[['web-welcome',30,1,62,3],['scam',1,10,35,-7],['tour',66,24,33,6],['pomodoro',8,50,34,4],['monster',34,36,40,-3]].map(([f,x,y,w,r])=>{const i=W.findIndex(a=>a[0]===f);
+return `<button data-i="${i}" aria-label="Open ${W[i][1]}" style="left:${x}%;top:${y}%;width:${w}%;--r:${r}deg"><img src="img/${f}.jpg" alt=""></button>`}).join('');
+let n=0;const show=i=>{n=(i+W.length)%W.length;const[f,t,s]=W[n];$('big').src=`img/${f}.jpg`;$('big').alt=t;$('bt').textContent=t;$('bs').textContent=s};
+document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){show(+b.dataset.i);$('dlg').showModal()}});
+$('prev').onclick=()=>show(n-1);$('next').onclick=()=>show(n+1);$('x').onclick=()=>$('dlg').close();
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('dlg').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1)});
+
+const links=()=>{const v=i=>$(i).value.trim(),sub=v('subject'),msg=v('message'),who=v('name'),q=encodeURIComponent;
+const text=[sub,msg,who&&'From '+who].filter(Boolean).join('\n\n');
+$('wa').href='https://wa.me/60197777297'+(text?'?text='+q(text):'');
+$('em').href='mailto:aqistina003@gmail.com?subject='+q(sub||'Portfolio enquiry')+'&body='+q([msg,who].filter(Boolean).join('\n\n'))};
+$('f').addEventListener('input',links);$('f').addEventListener('submit',e=>e.preventDefault());links();
+}</script>
+</body></html>
